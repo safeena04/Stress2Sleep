@@ -1,0 +1,2 @@
+estimate,ci90_lo,ci90_hi,bound,p_lower,p_upper,p_tost,equivalent,boot_sd,n_boot,n_nights,n_participants,e5_estimate_metric
+-0.01741,-0.07413,0.05253,0.5,0.0005,0.0005,0.0005,True,0.03867,2000,1401,16,-0.01741

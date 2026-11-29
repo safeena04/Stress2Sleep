@@ -1,0 +1,8 @@
+model,kind,alignment,n_rows,n_participants,pooled_mae,mean_participant_mae,pooled_r2
+personal_baseline,baseline,-,891,15,1.99757,1.95106,0.36387
+ridge_A,ridge,A,891,15,2.00139,1.9652,0.36389
+ridge_B,ridge,B,891,15,1.99442,1.93599,0.36567
+ridge_C,ridge,C,891,15,2.00523,1.96864,0.36079
+random_forest_A,random_forest,A,891,15,2.03858,1.99282,0.34922
+random_forest_B,random_forest,B,891,15,2.00803,1.94151,0.35752
+random_forest_C,random_forest,C,891,15,2.00535,1.9421,0.36416

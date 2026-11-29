@@ -1,0 +1,10 @@
+excluded_participant,model,pooled_mae_all,pooled_mae_without,minus_baseline_all,minus_baseline_without,n_rows_all,n_rows_without
+p12,ensemble,2.205,2.2056,0.0344,0.0345,1414,1413
+p12,hgb_monotone,2.257,2.2573,0.0863,0.0863,1414,1413
+p12,last_night,2.8439,2.8448,0.6733,0.6738,1414,1413
+p12,mixed_effects,2.5101,2.5107,0.3395,0.3396,1414,1413
+p12,mixed_effects_anchored,2.1813,2.1818,0.0107,0.0108,1414,1413
+p12,mlp,2.2295,2.2299,0.0589,0.0589,1414,1413
+p12,personal_baseline,2.1706,2.171,0.0,0.0,1414,1413
+p12,random_forest,2.1934,2.194,0.0227,0.023,1414,1413
+p12,ridge,2.1919,2.1924,0.0213,0.0214,1414,1413

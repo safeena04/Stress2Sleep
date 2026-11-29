@@ -1,0 +1,13 @@
+{
+  "label": "Exploratory, between-person sanity check (one night per participant); pre-specified in NEXT_STEPS.md before any MMASH analysis was run; associations, not causal effects, not a forecasting model",
+  "data_path": "C:\\Users\\rkred\\Downloads\\mmash-1.0.0\\multilevel-monitoring-of-activity-and-sleep-in-healthy-people-1.0.0\\DataPaper",
+  "n_users": 22,
+  "n_with_night": 21,
+  "verdict": {
+    "supported": false,
+    "sentence": "H1 not supported: the Daily Stress Inventory score and sleep efficiency do not show a significant negative correlation (one-sided p >= 0.05 or rho >= 0)."
+  },
+  "n_boot": 2000,
+  "seed": 20240601,
+  "runtime_sec": 18.3
+}

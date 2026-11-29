@@ -1,0 +1,17 @@
+family,reference,model,mean_mae_diff,wilcoxon_p,p_holm,ci_lo,ci_hi
+pre-specified: vs personal_baseline,personal_baseline,last_night,0.6237,0.0007,0.0046,0.5025,0.7352
+pre-specified: vs personal_baseline,personal_baseline,ridge,-0.0271,0.1928,0.5784,-0.1336,0.0331
+pre-specified: vs personal_baseline,personal_baseline,mixed_effects,0.2195,0.0443,0.2659,-0.5334,0.7857
+pre-specified: vs personal_baseline,personal_baseline,random_forest,-0.0471,0.9399,1.0,-0.202,0.0391
+pre-specified: vs personal_baseline,personal_baseline,hgb_monotone,0.0148,0.0577,0.2884,-0.1992,0.1465
+pre-specified: vs personal_baseline,personal_baseline,mlp,-0.0184,0.0833,0.333,-0.1292,0.044
+pre-specified: vs personal_baseline,personal_baseline,ensemble,-0.0459,0.8209,1.0,-0.1983,0.0435
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,last_night,0.6237,0.0007,0.0046,,
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,ridge,-0.0271,0.1928,0.5784,,
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,mixed_effects,0.2195,0.0443,0.2659,,
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,random_forest,-0.0471,0.9399,1.0,,
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,hgb_monotone,0.0148,0.0577,0.2884,,
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,mlp,-0.0184,0.0833,0.333,,
+pre-specified: vs lowest-MAE model (personal_baseline),personal_baseline,ensemble,-0.0459,0.8209,1.0,,
+post-hoc (exploratory),personal_baseline,mixed_effects_anchored,0.0069,0.0739,0.1013,-0.0036,0.0169
+post-hoc (exploratory),mixed_effects,mixed_effects_anchored,-0.2126,0.0507,0.1013,-0.7809,0.5311

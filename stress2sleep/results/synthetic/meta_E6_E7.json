@@ -1,0 +1,76 @@
+{
+  "E6": {
+    "best_mae_model": "ensemble",
+    "verdict": "No model is significantly better than ensemble; the simplest of the tied models is ridge.",
+    "friedman_p": 6.912572256133622e-30,
+    "n_participants": 48,
+    "models": [
+      "personal_baseline",
+      "last_night",
+      "ridge",
+      "mixed_effects",
+      "mixed_effects_anchored",
+      "random_forest",
+      "hgb_monotone",
+      "mlp",
+      "ensemble"
+    ],
+    "post_hoc_models": [
+      "mixed_effects_anchored"
+    ],
+    "bootstrap_seed": 20240601,
+    "n_bootstrap": 2000,
+    "ensemble_coverage90": [
+      0.8952668680765358,
+      0.8995859213250518,
+      0.8964984552008239
+    ],
+    "runtime_sec": 763.2,
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "E7": {
+    "models": [
+      "ridge",
+      "hgb_monotone",
+      "ensemble"
+    ],
+    "best_e6_learner": "ensemble",
+    "configs": [
+      "default",
+      "ewm_H7",
+      "shrunk_k7",
+      "balanced",
+      "poor_nights_lambda1",
+      "poor_nights_lambda2",
+      "ewm_H3",
+      "ewm_H14",
+      "ewm_H30",
+      "shrunk_k3",
+      "shrunk_k14"
+    ],
+    "halflife_main": 7.0,
+    "shrink_k_main": 7.0,
+    "bootstrap_seed": 20240601,
+    "n_bootstrap": 2000,
+    "n_units": 48,
+    "calibrate": false,
+    "main_helped": [
+      "ridge/balanced"
+    ],
+    "main_hurt": [
+      "ridge/ewm_H7",
+      "ridge/poor_nights_lambda1",
+      "ridge/poor_nights_lambda2",
+      "hgb_monotone/poor_nights_lambda1",
+      "hgb_monotone/poor_nights_lambda2",
+      "ensemble/ewm_H7",
+      "ensemble/poor_nights_lambda1",
+      "ensemble/poor_nights_lambda2"
+    ],
+    "runtime_sec": 4280.1
+  }
+}

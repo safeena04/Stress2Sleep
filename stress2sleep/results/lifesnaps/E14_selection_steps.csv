@@ -1,0 +1,7 @@
+step,participants,nights,participants_lost,nights_lost
+all daily rows,71,7410,0,0
+rows with a sleep record,69,3551,2,3859
+time in bed 180-960 min and minutesAsleep > 0,65,3452,4,99
++ tension share on day D-1 (09:00-20:59 answers) = eligible nights,53,1670,12,1782
+participants with >= 20 eligible nights (primary analysis set),31,1447,22,223
+participants with >= 10 eligible nights (sensitivity),44,1637,9,33

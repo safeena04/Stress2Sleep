@@ -1,0 +1,11 @@
+  E6 [pmdata] seed=0 personal_baseline  MAE=2.171 R2=0.257 cov90=0.899 0s
+  E6 [pmdata] seed=0 last_night         MAE=2.844 R2=-0.255 cov90=0.900 0s
+  E6 [pmdata] seed=0 ridge              MAE=2.192 R2=0.251 cov90=0.901 2s
+  E6 [pmdata] seed=0 mixed_effects      MAE=2.748 R2=-0.116 cov90=0.899 18s
+  E6 [pmdata] seed=0 mixed_effects_anchored MAE=2.180 R2=0.247 cov90=0.900 21s
+  E6 [pmdata] seed=0 random_forest      MAE=2.188 R2=0.256 cov90=0.902 41s
+  E6 [pmdata] seed=0 hgb_monotone       MAE=2.268 R2=0.209 cov90=0.907 34s
+  E6 [pmdata] seed=0 mlp                MAE=2.196 R2=0.250 cov90=0.905 11s
+  E6 [pmdata] seed=0 ensemble           MAE=2.193 R2=0.254 cov90=0.900 108s
+{"personal_baseline": [2.1707, true], "last_night": [2.8442, true], "ridge": [2.1919, true], "mixed_effects": [2.7481, true], "mixed_effects_anchored": [2.1798, true], "random_forest": [2.1881, true], "hgb_monotone": [2.2681, true], "mlp": [2.196, true], "ensemble": [2.1928, true]}
+ALL REPRODUCED

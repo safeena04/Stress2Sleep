@@ -1,0 +1,3 @@
+estimate,boot_mean,boot_sd,ci90_lo,ci90_hi,bound,inside_bounds,p_lower,p_upper,p_tost,n_boot,analysis,n_participants,n_nights,fixed_model_estimate,fixed_model_ci90_lo,fixed_model_ci90_hi,perm_null_sd,perm_null_mean,perm_observed,perm_p,perm_n,runtime_sec,perm_ci_lo,perm_ci_hi,perm_inside_bounds
+-0.01741,-8e-05,0.16203,-0.24014,0.26718,0.5,True,0.00399,0.00599,0.00599,500,E12,16,1414,-0.01741,-0.07413,0.05253,0.16571,-0.00511,-0.01741,0.535,199,146.8,-0.28999,0.25518,True
+0.03194,0.0414,0.2195,-0.31952,0.38791,0.8,True,0.002,0.002,0.002,500,E14,31,1447,0.03194,0.01742,0.04802,0.26909,0.02726,0.03194,0.46,199,26.8,-0.41071,0.47459,True

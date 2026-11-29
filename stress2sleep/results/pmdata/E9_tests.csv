@@ -1,0 +1,9 @@
+direction,comparison,mae_diff,ci_lo,ci_hi,wilcoxon_p,p_holm_primary
+A: today's stress -> tonight's SE,ridge_controls_plus_predictor vs ridge_controls_only,0.00234,0.00011,0.00511,0.46375,0.46375
+A: today's stress -> tonight's SE,ridge_controls_plus_predictor vs personal_baseline,-0.01484,-0.06826,0.02174,0.74356,
+B: tonight's SE -> tomorrow's stress,ridge_controls_plus_predictor vs ridge_controls_only,-0.00217,-0.00585,0.0017,0.17535,0.35071
+B: tonight's SE -> tomorrow's stress,ridge_controls_plus_predictor vs personal_baseline,-0.03497,-0.06722,-0.00127,0.03864,
+A (sensitivity: stress reported before bedtime),ridge_controls_plus_predictor vs ridge_controls_only,0.00193,0.00022,0.00406,0.29785,
+A (sensitivity: stress reported before bedtime),ridge_controls_plus_predictor vs personal_baseline,-0.0145,-0.06897,0.0221,0.82089,
+B (sensitivity: next-day report after waking),ridge_controls_plus_predictor vs ridge_controls_only,-0.00174,-0.005,0.00176,0.29785,
+B (sensitivity: next-day report after waking),ridge_controls_plus_predictor vs personal_baseline,-0.03625,-0.06724,-0.00427,0.02139,

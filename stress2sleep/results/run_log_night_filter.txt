@@ -1,0 +1,1371 @@
+=== night-filter re-run started Sat Nov 28 12:23:18 IST 2026 ===
+
+=== night filter log started Sat Nov 28 12:23:18 IST 2026 ===
+participant_id  logs_total  eligible  logs_dropped_not_night  kept_logs  nights_with_se_next_before  nights_with_se_next_after
+           p01         155       155                       0        155                         137                        137
+           p02         158       145                       0        145                          94                         94
+           p03          84        77                       0         77                          42                         42
+           p04         188       145                       0        145                         132                        132
+           p05         133       122                       0        122                         107                        107
+           p06         165       153                       1        152                         144                        143
+           p07         161       146                       2        144                         128                        127
+           p08         143       137                       1        136                          96                         95
+           p09         142       140                       4        136                          93                         91
+           p10         103       101                       0        101                          82                         82
+           p11         128       123                       0        123                         106                        106
+           p12           8         5                       4          1                           2                          1
+           p13          57        52                       0         52                          34                         34
+           p14         138       120                       1        119                         103                        102
+           p15         148       146                       0        146                          92                         92
+           p16         153       151                      85         66                          81                         29
+TOTAL {'logs_total': 2064, 'eligible': 1918, 'logs_dropped_not_night': 98, 'kept_logs': 1820, 'nights_with_se_next_before': 1473, 'nights_with_se_next_after': 1414}
+=== exit code 0 at Sat Nov 28 12:23:22 IST 2026 ===
+
+=== E1 E4 E5 E6 E7 (pmdata) started Sat Nov 28 12:23:22 IST 2026 ===
+PMData: {'participants': 16, 'days': 1414, 'labelled_nights': 1414, 'se_mean': 87.39, 'se_sd': 3.35, 'stress_mean': 3.08, 'poor_se_rate': 0.211}
+  E1 seed=0 Population mean                          MAE=2.698 R2=-0.056 viol=0.000
+  E1 seed=0 Personal baseline (past nights)          MAE=2.171 R2=0.269 viol=0.000
+  E1 seed=0 Last night's SE                          MAE=2.844 R2=-0.236 viol=0.000
+  E1 seed=0 Ridge, stress + baseline                 MAE=2.192 R2=0.261 viol=0.720
+  E1 seed=0 Boosting, unconstrained                  MAE=2.303 R2=0.175 viol=0.999
+  E1 seed=0 Boosting, monotone, stress only          MAE=2.771 R2=-0.123 viol=0.000
+  E1 seed=0 Boosting, monotone, absolute target      MAE=2.269 R2=0.209 viol=0.000
+  E1 seed=0 Boosting, monotone (main)                MAE=2.257 R2=0.214 viol=0.000
+  E1 seed=0 Boosting, monotone, full context         MAE=2.343 R2=0.172 viol=0.000
+
+== E1_benchmark ==
+                              model  mae_mean  mae_std  rmse_mean  rmse_std  r2_mean  r2_std  auroc_poor_mean  auroc_poor_std  coverage90_mean  coverage90_std  interval_width_mean  interval_width_std  monotonicity_violation_rate_mean  monotonicity_violation_rate_std  est_gain_minus1_mean  est_gain_minus1_std true_gain_minus1_mean  true_gain_minus1_std effect_abs_error_mean  effect_abs_error_std
+                    Population mean     2.698      NaN      3.441       NaN   -0.056     NaN              NaN             NaN            0.895             NaN               10.889                 NaN                             0.000                              NaN                 0.000                  NaN                   NaN                   NaN                   NaN                   NaN
+    Personal baseline (past nights)     2.171      NaN      2.862       NaN    0.269     NaN            0.780             NaN            0.900             NaN                8.958                 NaN                             0.000                              NaN                 0.000                  NaN                   NaN                   NaN                   NaN                   NaN
+                    Last night's SE     2.844      NaN      3.723       NaN   -0.236     NaN            0.718             NaN            0.900             NaN               11.969                 NaN                             0.000                              NaN                 0.000                  NaN                   NaN                   NaN                   NaN                   NaN
+           Ridge, stress + baseline     2.192      NaN      2.878       NaN    0.261     NaN            0.774             NaN            0.897             NaN                9.065                 NaN                             0.720                              NaN                -0.017                  NaN                   NaN                   NaN                   NaN                   NaN
+            Boosting, unconstrained     2.303      NaN      3.042       NaN    0.175     NaN            0.734             NaN            0.897             NaN                9.857                 NaN                             0.999                              NaN                -0.217                  NaN                   NaN                   NaN                   NaN                   NaN
+    Boosting, monotone, stress only     2.771      NaN      3.549       NaN   -0.123     NaN            0.360             NaN            0.890             NaN               11.318                 NaN                             0.000                              NaN                 0.548                  NaN                   NaN                   NaN                   NaN                   NaN
+Boosting, monotone, absolute target     2.269      NaN      2.978       NaN    0.209     NaN            0.747             NaN            0.902             NaN                9.570                 NaN                             0.000                              NaN                 0.509                  NaN                   NaN                   NaN                   NaN                   NaN
+          Boosting, monotone (main)     2.257      NaN      2.969       NaN    0.214     NaN            0.746             NaN            0.907             NaN                9.664                 NaN                             0.000                              NaN                 0.435                  NaN                   NaN                   NaN                   NaN                   NaN
+   Boosting, monotone, full context     2.343      NaN      3.047       NaN    0.172     NaN            0.723             NaN            0.904             NaN                9.795                 NaN                             0.000                              NaN                 0.331                  NaN                   NaN                   NaN                   NaN                   NaN
+  E4 seed=0 done
+
+== E4_augmentation ==
+                  variant              model  mae_mean  mae_std  r2_mean  r2_std effect_abs_error_mean  effect_abs_error_std  est_gain_minus1_mean  est_gain_minus1_std true_gain_minus1_mean  true_gain_minus1_std
+                Real only              Ridge     2.192      NaN    0.261     NaN                   NaN                   NaN                -0.017                  NaN                   NaN                   NaN
+                Real only Boosting, monotone     2.257      NaN    0.214     NaN                   NaN                   NaN                 0.435                  NaN                   NaN                   NaN
+   Real + synthetic (1:1)              Ridge     2.191      NaN    0.264     NaN                   NaN                   NaN                -0.039                  NaN                   NaN                   NaN
+   Real + synthetic (1:1) Boosting, monotone     2.218      NaN    0.237     NaN                   NaN                   NaN                 0.428                  NaN                   NaN                   NaN
+   Real + synthetic (1:3)              Ridge     2.194      NaN    0.262     NaN                   NaN                   NaN                -0.002                  NaN                   NaN                   NaN
+   Real + synthetic (1:3) Boosting, monotone     2.261      NaN    0.201     NaN                   NaN                   NaN                 0.434                  NaN                   NaN                   NaN
+Synthetic only, 3x (TSTR)              Ridge     2.205      NaN    0.256     NaN                   NaN                   NaN                -0.160                  NaN                   NaN                   NaN
+Synthetic only, 3x (TSTR) Boosting, monotone     2.314      NaN    0.171     NaN                   NaN                   NaN                 0.495                  NaN                   NaN                   NaN
+  E5 PMData seed=0 Ridge: obs=-0.017 null=-0.028 p=0.550
+  E5 PMData seed=0 Boosting, monotone: obs=0.435 null=0.513 p=0.750
+
+== E5_permutation_test ==
+condition              model  seed  observed_gain  null_mean_gain  null_sd_gain  excess_gain  p_value  n_perm
+   PMData              Ridge     0         -0.017          -0.028         0.218        0.011     0.55      19
+   PMData Boosting, monotone     0          0.435           0.513         0.152       -0.078     0.75      19
+  E6 [pmdata] seed=0 personal_baseline  MAE=2.171 R2=0.269 cov90=0.900 0s
+  E6 [pmdata] seed=0 last_night         MAE=2.844 R2=-0.236 cov90=0.900 0s
+  E6 [pmdata] seed=0 ridge              MAE=2.192 R2=0.261 cov90=0.897 1s
+  E6 [pmdata] seed=0 mixed_effects      MAE=2.510 R2=0.052 cov90=0.902 18s
+  E6 [pmdata] seed=0 mixed_effects_anchored MAE=2.181 R2=0.259 cov90=0.900 19s
+  E6 [pmdata] seed=0 random_forest      MAE=2.193 R2=0.265 cov90=0.901 42s
+  E6 [pmdata] seed=0 hgb_monotone       MAE=2.257 R2=0.214 cov90=0.907 36s
+  E6 [pmdata] seed=0 mlp                MAE=2.230 R2=0.236 cov90=0.905 12s
+  E6 [pmdata] seed=0 ensemble           MAE=2.205 R2=0.253 cov90=0.898 108s
+
+== E6_model_comparison ==
+                 model  n_seeds  mae_mean  mae_std  rmse_mean  rmse_std  r2_mean  r2_std  fold_r2_mean_mean  fold_r2_mean_std  auroc_poor_mean  auroc_poor_std  coverage90_mean  coverage90_std  interval_width_mean  interval_width_std  monotonicity_violation_rate_mean  monotonicity_violation_rate_std  est_gain_minus1_mean  est_gain_minus1_std  runtime_sec_mean  runtime_sec_std  post_hoc  mean_participant_mae  mean_rank
+     personal_baseline        1     2.171      NaN      2.862       NaN    0.269     NaN             -0.087               NaN            0.780             NaN            0.900             NaN                8.958                 NaN                             0.000                              NaN                 0.000                  NaN             0.359              NaN     False                 2.127      2.969
+            last_night        1     2.844      NaN      3.723       NaN   -0.236     NaN             -0.813               NaN            0.718             NaN            0.900             NaN               11.969                 NaN                             0.000                              NaN                 0.000                  NaN             0.339              NaN     False                 2.729      7.719
+                 ridge        1     2.192      NaN      2.878       NaN    0.261     NaN             -0.100               NaN            0.774             NaN            0.897             NaN                9.065                 NaN                             0.720                              NaN                -0.017                  NaN             1.318              NaN     False                 2.141      3.688
+         mixed_effects        1     2.510      NaN      3.260       NaN    0.052     NaN             -0.323               NaN            0.613             NaN            0.902             NaN               10.497                 NaN                             0.677                              NaN                -0.066                  NaN            18.279              NaN     False                 2.408      5.125
+mixed_effects_anchored        1     2.181      NaN      2.882       NaN    0.259     NaN             -0.110               NaN            0.777             NaN            0.900             NaN                9.054                 NaN                             0.801                              NaN                -0.042                  NaN            19.393              NaN      True                 2.135        NaN
+         random_forest        1     2.193      NaN      2.871       NaN    0.265     NaN             -0.102               NaN            0.778             NaN            0.901             NaN                9.115                 NaN                             0.965                              NaN                -0.059                  NaN            42.272              NaN     False                 2.122      3.562
+          hgb_monotone        1     2.257      NaN      2.969       NaN    0.214     NaN             -0.177               NaN            0.746             NaN            0.907             NaN                9.664                 NaN                             0.000                              NaN                 0.435                  NaN            35.658              NaN     False                 2.214      5.062
+                   mlp        1     2.230      NaN      2.927       NaN    0.236     NaN             -0.134               NaN            0.759             NaN            0.905             NaN                9.188                 NaN                             0.695                              NaN                 0.053                  NaN            11.980              NaN     False                 2.189      4.562
+              ensemble        1     2.205      NaN      2.893       NaN    0.253     NaN             -0.109               NaN            0.764             NaN            0.898             NaN                9.058                 NaN                             0.789                              NaN                -0.011                  NaN           107.589              NaN     False                 2.147      3.312
+
+== E6_per_participant_mae ==
+participant_id  seed  personal_baseline  last_night  ridge  mixed_effects  mixed_effects_anchored  random_forest  hgb_monotone   mlp  ensemble
+           p01     0              1.661       2.388  1.659          1.862                   1.667          1.612         1.642 1.670     1.636
+           p02     0              2.935       4.070  2.935          2.960                   2.933          2.962         3.038 2.927     2.950
+           p03     0              2.201       2.728  2.201          2.182                   2.196          2.138         2.307 2.274     2.168
+           p04     0              1.944       2.594  1.949          2.162                   1.982          1.886         2.001 2.062     1.927
+           p05     0              2.200       2.743  2.287          2.523                   2.176          2.322         2.315 2.284     2.310
+           p06     0              2.043       2.597  2.105          2.400                   2.053          2.142         2.223 2.150     2.120
+           p07     0              2.434       3.147  2.429          2.391                   2.445          2.455         2.453 2.407     2.429
+           p08     0              1.918       2.627  1.921          1.970                   1.929          1.873         2.001 1.871     1.884
+           p09     0              3.034       3.898  3.096          3.630                   3.030          3.117         3.356 3.261     3.200
+           p10     0              1.974       2.786  1.982          2.385                   1.970          2.020         2.332 2.170     2.150
+           p11     0              1.682       2.337  1.707          2.143                   1.687          1.745         1.670 1.710     1.729
+           p12     0              1.634       1.634  1.583          1.700                   1.555          1.296         1.804 1.751     1.490
+           p13     0              2.159       2.597  2.131          2.024                   2.187          2.114         2.043 2.161     2.101
+           p14     0              2.797       3.284  2.796          4.803                   2.813          2.787         2.725 2.843     2.775
+           p15     0              1.946       2.567  1.977          1.951                   1.980          2.004         2.029 1.961     1.993
+           p16     0              1.463       1.666  1.505          1.446                   1.557          1.485         1.485 1.520     1.486
+
+== E6_pairwise_tests ==
+                                                family         reference                  model  mean_mae_diff  wilcoxon_p  p_holm  ci_lo  ci_hi
+                   pre-specified: vs personal_baseline personal_baseline             last_night          0.603       0.001   0.005  0.471  0.722
+                   pre-specified: vs personal_baseline personal_baseline                  ridge          0.015       0.105   0.314 -0.003  0.032
+                   pre-specified: vs personal_baseline personal_baseline          mixed_effects          0.282       0.008   0.038  0.090  0.564
+                   pre-specified: vs personal_baseline personal_baseline          random_forest         -0.004       0.562   0.991 -0.064  0.040
+                   pre-specified: vs personal_baseline personal_baseline           hgb_monotone          0.087       0.013   0.052  0.027  0.151
+                   pre-specified: vs personal_baseline personal_baseline                    mlp          0.062       0.004   0.025  0.027  0.099
+                   pre-specified: vs personal_baseline personal_baseline               ensemble          0.020       0.495   0.991 -0.020  0.060
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline             last_night          0.603       0.001   0.005    NaN    NaN
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline                  ridge          0.015       0.105   0.314    NaN    NaN
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline          mixed_effects          0.282       0.008   0.038    NaN    NaN
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline          random_forest         -0.004       0.562   0.991    NaN    NaN
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline           hgb_monotone          0.087       0.013   0.052    NaN    NaN
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline                    mlp          0.062       0.004   0.025    NaN    NaN
+pre-specified: vs lowest-MAE model (personal_baseline) personal_baseline               ensemble          0.020       0.495   0.991    NaN    NaN
+                                post-hoc (exploratory) personal_baseline mixed_effects_anchored          0.008       0.117   0.117 -0.009  0.026
+                                post-hoc (exploratory)     mixed_effects mixed_effects_anchored         -0.273       0.018   0.036 -0.554 -0.075
+
+== E6_ensemble_weights ==
+ seed held_out  ridge  mixed_effects  random_forest  hgb_monotone   mlp
+    0      p06  0.493          0.008          0.238         0.000 0.261
+    0      p01  0.243          0.023          0.475         0.000 0.259
+    0      p04  0.754          0.000          0.246         0.000 0.000
+    0      p07  0.062          0.053          0.566         0.000 0.319
+    0      p05  0.354          0.027          0.619         0.000 0.000
+    0      p11  0.297          0.041          0.546         0.009 0.108
+    0      p14  0.202          0.000          0.566         0.106 0.126
+    0      p08  0.485          0.000          0.144         0.072 0.299
+    0      p02  0.286          0.036          0.656         0.022 0.000
+    0      p15  0.378          0.004          0.618         0.000 0.000
+    0      p09  0.230          0.017          0.071         0.116 0.566
+    0      p10  0.148          0.106          0.032         0.044 0.669
+    0      p03  0.620          0.103          0.277         0.000 0.000
+    0      p13  0.514          0.113          0.373         0.000 0.000
+    0      p16  0.658          0.044          0.298         0.000 0.000
+    0      p12  0.538          0.077          0.366         0.000 0.020
+
+== E6_mixed_effects_slopes ==
+                 model  post_hoc  seed held_out re_structure  intercept_sd  slope_sd_per_stress_level  slope_sd_std_units  intercept_slope_corr  baseline_coef
+         mixed_effects     False     0      p06        slope         0.694                      1.983               1.344                -0.026         -0.499
+         mixed_effects     False     0      p01        slope         0.758                      1.910               1.353                -0.034         -0.541
+         mixed_effects     False     0      p04        slope         2.083                      0.085               0.056                -0.703         -1.090
+         mixed_effects     False     0      p07        slope         0.801                      1.927               1.289                -0.036         -0.541
+         mixed_effects     False     0      p05        slope         0.487                      1.976               1.319                -0.007         -0.351
+         mixed_effects     False     0      p11        slope         1.055                      2.369               1.652                -0.014         -0.728
+         mixed_effects     False     0      p14        slope         1.558                      0.208               0.144                -0.421         -1.029
+         mixed_effects     False     0      p08        slope         1.858                      0.175               0.116                -0.248         -0.976
+         mixed_effects     False     0      p02        slope         1.862                      0.183               0.128                -0.105         -0.990
+         mixed_effects     False     0      p15        slope         1.858                      0.188               0.128                -0.119         -0.965
+         mixed_effects     False     0      p09        slope         1.557                      0.100               0.066                 1.000         -0.882
+         mixed_effects     False     0      p10        slope         1.859                      0.135               0.092                -0.411         -0.984
+         mixed_effects     False     0      p03        slope         1.890                      0.171               0.118                -0.162         -0.986
+         mixed_effects     False     0      p13        slope         1.912                      0.182               0.125                -0.119         -0.998
+         mixed_effects     False     0      p16        slope         1.889                      0.171               0.117                -0.120         -0.983
+         mixed_effects     False     0      p12        slope         1.843                      0.169               0.115                -0.172         -0.987
+mixed_effects_anchored      True     0      p06        slope         0.298                      0.227               0.154                -1.000            NaN
+mixed_effects_anchored      True     0      p01        slope         0.871                      0.841               0.596                 0.106            NaN
+mixed_effects_anchored      True     0      p04        slope         0.141                      0.131               0.086                -1.000            NaN
+mixed_effects_anchored      True     0      p07        slope         0.290                      0.227               0.152                -1.000            NaN
+mixed_effects_anchored      True     0      p05        slope         0.277                      0.230               0.154                -1.000            NaN
+mixed_effects_anchored      True     0      p11        slope         0.287                      0.226               0.158                -1.000            NaN
+mixed_effects_anchored      True     0      p14        slope         0.276                      0.205               0.141                -1.000            NaN
+mixed_effects_anchored      True     0      p08        slope         0.853                      0.912               0.607                 0.093            NaN
+mixed_effects_anchored      True     0      p02        slope         0.200                      0.186               0.131                -1.000            NaN
+mixed_effects_anchored      True     0      p15        slope         0.268                      0.239               0.163                -1.000            NaN
+mixed_effects_anchored      True     0      p09        slope         0.833                      0.878               0.573                 0.080            NaN
+mixed_effects_anchored      True     0      p10        slope         0.291                      0.220               0.150                -1.000            NaN
+mixed_effects_anchored      True     0      p03        slope         0.837                      0.908               0.626                 0.092            NaN
+mixed_effects_anchored      True     0      p13        slope         0.281                      0.223               0.153                -1.000            NaN
+mixed_effects_anchored      True     0      p16        slope         0.283                      0.214               0.146                -1.000            NaN
+mixed_effects_anchored      True     0      p12        slope         0.272                      0.215               0.147                -1.000            NaN
+
+== E6_summary.md ==
+# E6: five-model comparison (pmdata)
+
+Leave-one-participant-out evaluation on identical folds for every model; 16 held-out participants (1 dataset run(s), seeds [0]). Feature set `stress_baseline`, expanding personal baseline, no sample weights.
+
+## Verdict
+
+No model is significantly better than personal_baseline; the simplest of the tied models is personal_baseline.
+
+Tied set (not significantly worse than personal_baseline): personal_baseline, ridge, random_forest, hgb_monotone, ensemble. Simplicity order used to break ties: personal_baseline < last_night < ridge < mixed_effects < hgb_monotone < random_forest < mlp < ensemble.
+
+The verdict, the Friedman test and the Holm families use the 8 pre-specified models only. Post-hoc model(s) (mixed_effects_anchored) are reported separately below.
+
+## Results (mean over seeds)
+
+| model | MAE | RMSE | R2 | within-person R2 | AUROC SE<85 | cov90 | width | mono. viol. | est. gain (-1 stress) | runtime s | mean rank |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| personal_baseline | 2.171 | 2.862 | 0.269 | -0.087 | 0.780 | 0.900 | 8.958 | 0.000 | 0.000 | 0.359 | 2.969 |
+| last_night | 2.844 | 3.723 | -0.236 | -0.813 | 0.718 | 0.900 | 11.969 | 0.000 | 0.000 | 0.339 | 7.719 |
+| ridge | 2.192 | 2.878 | 0.261 | -0.100 | 0.774 | 0.897 | 9.065 | 0.720 | -0.017 | 1.318 | 3.688 |
+| mixed_effects | 2.510 | 3.260 | 0.052 | -0.323 | 0.613 | 0.902 | 10.497 | 0.677 | -0.066 | 18.279 | 5.125 |
+| mixed_effects_anchored (post-hoc) | 2.181 | 2.882 | 0.259 | -0.110 | 0.777 | 0.900 | 9.054 | 0.801 | -0.042 | 19.393 |  |
+| random_forest | 2.193 | 2.871 | 0.265 | -0.102 | 0.778 | 0.901 | 9.115 | 0.965 | -0.059 | 42.272 | 3.562 |
+| hgb_monotone | 2.257 | 2.969 | 0.214 | -0.177 | 0.746 | 0.907 | 9.664 | 0.000 | 0.435 | 35.658 | 5.062 |
+| mlp | 2.230 | 2.927 | 0.236 | -0.134 | 0.759 | 0.905 | 9.188 | 0.695 | 0.053 | 11.980 | 4.562 |
+| ensemble | 2.205 | 2.893 | 0.253 | -0.109 | 0.764 | 0.898 | 9.058 | 0.789 | -0.011 | 107.589 | 3.312 |
+
+Friedman test across the 8 pre-specified models over 16 participants: chi2 = 43.67, p = 0.0000. Mean rank 1 = lowest per-participant MAE (not defined for post-hoc models).
+
+## Each model vs the personal baseline
+
+Difference = model MAE minus personal-baseline MAE per participant (negative = better than the baseline). Wilcoxon signed-rank, Holm-adjusted across these comparisons; 95% bootstrap CI (2,000 resamples of participants).
+
+| model | MAE diff | Wilcoxon p | Holm p | CI lo | CI hi |
+|---|---|---|---|---|---|
+| last_night | 0.603 | 0.0007 | 0.0046 | 0.471 | 0.722 |
+| ridge | 0.015 | 0.1046 | 0.3138 | -0.003 | 0.032 |
+| mixed_effects | 0.282 | 0.0076 | 0.0381 | 0.090 | 0.564 |
+| random_forest | -0.004 | 0.5619 | 0.9908 | -0.064 | 0.040 |
+| hgb_monotone | 0.087 | 0.0131 | 0.0524 | 0.027 | 0.151 |
+| mlp | 0.062 | 0.0042 | 0.0251 | 0.027 | 0.099 |
+| ensemble | 0.020 | 0.4954 | 0.9908 | -0.020 | 0.060 |
+
+## Each model vs the lowest-MAE model (personal_baseline)
+
+Holm-adjusted across these comparisons. This family decides the verdict above.
+
+| model | MAE diff | Wilcoxon p | Holm p |
+|---|---|---|---|
+| last_night | 0.603 | 0.0007 | 0.0046 |
+| ridge | 0.015 | 0.1046 | 0.3138 |
+| mixed_effects | 0.282 | 0.0076 | 0.0381 |
+| random_forest | -0.004 | 0.5619 | 0.9908 |
+| hgb_monotone | 0.087 | 0.0131 | 0.0524 |
+| mlp | 0.062 | 0.0042 | 0.0251 |
+| ensemble | 0.020 | 0.4954 | 0.9908 |
+
+## mixed_effects: why a new person can get a poor prediction (pre-specified model, reported as specified)
+
+`mixed_effects` was specified with the personal baseline as a fixed effect and a random intercept per participant. A held-out person has no random intercept, so their prediction uses the fixed effects only. Because the random intercept already explains how high or low each person sleeps overall, the baseline's fixed-effect coefficient is estimated mostly from how a person's own running baseline wobbles around their average (regression to the mean) and not from differences between people. On the anchored target (SE minus baseline) that pushes the coefficient toward -1, and a coefficient of -1 means the prediction ignores the baseline: a new person then gets roughly the population-average SE. This is a property of the specification, not a coding error, and the model is reported as specified.
+Estimated fixed-effect coefficient on the personal baseline across the 16 folds: mean -0.85 (range -1.09 to -0.35); 0 would mean the baseline is used fully (as the personal-baseline model does), -1 means it is ignored.
+
+## Post-hoc variant: mixed_effects_anchored (exploratory)
+
+Added after the pre-specified `mixed_effects` had been run on PMData, so it is post-hoc and is not part of the pre-specified comparison, the verdict or the ensemble. It is motivated by the structural problem described above, not by its score: it keeps the same anchored target (SE minus the personal baseline) and the same random intercept + random slope on `stress_dev`, but leaves `se_baseline` out of the fixed effects, so the random intercept cannot turn the baseline coefficient into a regression-to-the-mean estimate. A held-out person is predicted as their own baseline plus the fixed effects. Before it was run on PMData it was checked on synthetic data, where it recovers the true average stress effect (and reports about zero on the null control).
+
+| vs | model | MAE diff | Wilcoxon p | Holm p (2 comparisons) | CI lo | CI hi |
+|---|---|---|---|---|---|---|
+| personal_baseline | mixed_effects_anchored | 0.008 | 0.1167 | 0.1167 | -0.009 | 0.026 |
+| mixed_effects | mixed_effects_anchored | -0.273 | 0.0182 | 0.0365 | -0.554 | -0.075 |
+
+Difference = post-hoc model MAE minus the reference's MAE per participant (negative = better). Exploratory: even a significant result here would be a hypothesis for new data.
+
+## Mixed-effects random slopes
+
+`mixed_effects`: structure used in 16 folds (slope = 16); random-slope SD on stress_dev averaged 0.746 SE points per stress level (range 0.085 to 2.369); intercept-slope correlation averaged -0.11.  
+`mixed_effects_anchored`: structure used in 16 folds (slope = 16); random-slope SD on stress_dev averaged 0.380 SE points per stress level (range 0.131 to 0.912); intercept-slope correlation averaged -0.73.  
+Per-fold values: `E6_mixed_effects_slopes.csv`.
+
+## Limitations and notes
+
+- **Ensemble calibration shortcut.** The ensemble's conformal intervals reuse the inner out-of-fold member predictions instead of refitting the whole stack for calibration. The NNLS weights were fitted on those same predictions (5 parameters), so the calibration residuals are slightly optimistic and the intervals may be a little too narrow. Ensemble 90% coverage: 0.898 (target 0.90).
+- The ensemble is a convex combination of the five models, so the monotone guarantee does not hold for it; its violation rate is reported in the table.
+- The estimated stress gain and what-if curves describe what each model predicts, not a causal effect of stress on sleep.
+- Holm correction is applied within each comparison family (vs personal baseline; vs the lowest-MAE model). The lowest-MAE model is chosen by the table's pooled MAE, then compared by per-participant MAE.
+- 'Better' requires lower mean MAE and Holm-adjusted p < 0.05; otherwise it is called a tie and the simpler model is preferred (the simplicity order is a judgement call, listed above).
+
+  E7 [pmdata] seed=0 ridge         default                MAE=2.192 AUROC=0.776 1s
+  E7 [pmdata] seed=0 ridge         ewm_H7                 MAE=2.198 AUROC=0.790 1s
+  E7 [pmdata] seed=0 ridge         shrunk_k7              MAE=2.191 AUROC=0.777 1s
+  E7 [pmdata] seed=0 ridge         balanced               MAE=2.184 AUROC=0.776 1s
+  E7 [pmdata] seed=0 ridge         poor_nights_lambda1    MAE=2.299 AUROC=0.772 1s
+  E7 [pmdata] seed=0 ridge         poor_nights_lambda2    MAE=2.436 AUROC=0.769 1s
+  E7 [pmdata] seed=0 ridge         ewm_H3                 MAE=2.236 AUROC=0.784 1s
+  E7 [pmdata] seed=0 ridge         ewm_H14                MAE=2.188 AUROC=0.789 1s
+  E7 [pmdata] seed=0 ridge         ewm_H30                MAE=2.185 AUROC=0.786 1s
+  E7 [pmdata] seed=0 ridge         shrunk_k3              MAE=2.182 AUROC=0.777 1s
+  E7 [pmdata] seed=0 ridge         shrunk_k14             MAE=2.207 AUROC=0.773 1s
+  E7 [pmdata] seed=0 hgb_monotone  default                MAE=2.257 AUROC=0.748 6s
+  E7 [pmdata] seed=0 hgb_monotone  ewm_H7                 MAE=2.265 AUROC=0.770 6s
+  E7 [pmdata] seed=0 hgb_monotone  shrunk_k7              MAE=2.285 AUROC=0.760 6s
+  E7 [pmdata] seed=0 hgb_monotone  balanced               MAE=2.292 AUROC=0.734 10s
+  E7 [pmdata] seed=0 hgb_monotone  poor_nights_lambda1    MAE=2.393 AUROC=0.735 11s
+  E7 [pmdata] seed=0 hgb_monotone  poor_nights_lambda2    MAE=2.525 AUROC=0.726 11s
+  E7 [pmdata] seed=0 hgb_monotone  ewm_H3                 MAE=2.317 AUROC=0.766 6s
+  E7 [pmdata] seed=0 hgb_monotone  ewm_H14                MAE=2.242 AUROC=0.778 7s
+  E7 [pmdata] seed=0 hgb_monotone  ewm_H30                MAE=2.254 AUROC=0.764 7s
+  E7 [pmdata] seed=0 hgb_monotone  shrunk_k3              MAE=2.264 AUROC=0.754 7s
+  E7 [pmdata] seed=0 hgb_monotone  shrunk_k14             MAE=2.337 AUROC=0.761 7s
+
+== E7_weights ==
+       model              config        tier    family baseline_mode  halflife  shrink_k sample_weighting  poor_weight  n_units  mae_std_over_seeds   mae  rmse    r2  fold_r2_mean  auroc_poor  bal_acc_poor  mean_participant_mae  mae_diff_vs_default  wilcoxon_p  p_holm  ci_lo  ci_hi  auroc_diff_vs_default           mae_verdict
+       ridge             default   reference  baseline     expanding       NaN       NaN             none          1.0       16                 NaN 2.192 2.878 0.261        -0.100       0.776         0.617                 2.141                  NaN         NaN     NaN    NaN    NaN                    NaN             reference
+       ridge              ewm_H7        main  baseline           ewm       7.0       NaN             none          1.0       16                 NaN 2.198 2.867 0.267        -0.094       0.790         0.626                 2.158                0.016       0.375   0.751 -0.014  0.049                  0.014 no significant change
+       ridge           shrunk_k7        main  baseline        shrunk       NaN       7.0             none          1.0       16                 NaN 2.191 2.874 0.263        -0.082       0.777         0.619                 2.128               -0.013       0.211   0.634 -0.046  0.022                  0.001 no significant change
+       ridge            balanced        main weighting     expanding       NaN       NaN         balanced          1.0       16                 NaN 2.184 2.874 0.263        -0.100       0.776         0.607                 2.139               -0.002       0.597   0.751 -0.014  0.010                  0.000 no significant change
+       ridge poor_nights_lambda1        main weighting     expanding       NaN       NaN      poor_nights          1.0       16                 NaN 2.299 2.949 0.224        -0.172       0.772         0.671                 2.277                0.136       0.000   0.001  0.076  0.213                 -0.004                  hurt
+       ridge poor_nights_lambda2        main weighting     expanding       NaN       NaN      poor_nights          2.0       16                 NaN 2.436 3.066 0.161        -0.288       0.769         0.678                 2.431                0.290       0.000   0.000  0.191  0.412                 -0.007                  hurt
+       ridge              ewm_H3 sensitivity  baseline           ewm       3.0       NaN             none          1.0       16                 NaN 2.236 2.911 0.244        -0.118       0.784         0.606                 2.185                0.043       0.044   0.222  0.009  0.075                  0.008 no significant change
+       ridge             ewm_H14 sensitivity  baseline           ewm      14.0       NaN             none          1.0       16                 NaN 2.188 2.860 0.270        -0.091       0.789         0.631                 2.150                0.008       0.900   1.000 -0.020  0.043                  0.013 no significant change
+       ridge             ewm_H30 sensitivity  baseline           ewm      30.0       NaN             none          1.0       16                 NaN 2.185 2.864 0.268        -0.093       0.786         0.635                 2.142                0.000       0.821   1.000 -0.020  0.025                  0.010 no significant change
+       ridge           shrunk_k3 sensitivity  baseline        shrunk       NaN       3.0             none          1.0       16                 NaN 2.182 2.862 0.269        -0.079       0.777         0.629                 2.123               -0.018       0.074   0.296 -0.041  0.006                  0.000 no significant change
+       ridge          shrunk_k14 sensitivity  baseline        shrunk       NaN      14.0             none          1.0       16                 NaN 2.207 2.893 0.254        -0.092       0.773         0.607                 2.141               -0.001       0.632   1.000 -0.044  0.051                 -0.003 no significant change
+hgb_monotone             default   reference  baseline     expanding       NaN       NaN             none          1.0       16                 NaN 2.257 2.969 0.214        -0.177       0.748         0.619                 2.214                  NaN         NaN     NaN    NaN    NaN                    NaN             reference
+hgb_monotone              ewm_H7        main  baseline           ewm       7.0       NaN             none          1.0       16                 NaN 2.265 2.960 0.219        -0.185       0.770         0.622                 2.183               -0.031       0.782   1.000 -0.139  0.045                  0.022 no significant change
+hgb_monotone           shrunk_k7        main  baseline        shrunk       NaN       7.0             none          1.0       16                 NaN 2.285 2.984 0.206        -0.182       0.760         0.623                 2.226                0.012       0.940   1.000 -0.056  0.090                  0.012 no significant change
+hgb_monotone            balanced        main weighting     expanding       NaN       NaN         balanced          1.0       16                 NaN 2.292 3.009 0.192        -0.212       0.734         0.612                 2.211               -0.003       0.433   1.000 -0.103  0.064                 -0.014 no significant change
+hgb_monotone poor_nights_lambda1        main weighting     expanding       NaN       NaN      poor_nights          1.0       16                 NaN 2.393 3.073 0.158        -0.326       0.735         0.632                 2.426                0.212       0.001   0.003  0.105  0.342                 -0.013                  hurt
+hgb_monotone poor_nights_lambda2        main weighting     expanding       NaN       NaN      poor_nights          2.0       16                 NaN 2.525 3.208 0.082        -0.494       0.726         0.625                 2.567                0.353       0.000   0.002  0.217  0.500                 -0.022                  hurt
+hgb_monotone              ewm_H3 sensitivity  baseline           ewm       3.0       NaN             none          1.0       16                 NaN 2.317 3.013 0.190        -0.220       0.766         0.608                 2.293                0.079       0.034   0.168  0.006  0.148                  0.018 no significant change
+hgb_monotone             ewm_H14 sensitivity  baseline           ewm      14.0       NaN             none          1.0       16                 NaN 2.242 2.922 0.239        -0.188       0.778         0.646                 2.222                0.008       1.000   1.000 -0.074  0.093                  0.030 no significant change
+hgb_monotone             ewm_H30 sensitivity  baseline           ewm      30.0       NaN             none          1.0       16                 NaN 2.254 2.946 0.226        -0.176       0.764         0.639                 2.236                0.022       0.562   1.000 -0.023  0.074                  0.016 no significant change
+hgb_monotone           shrunk_k3 sensitivity  baseline        shrunk       NaN       3.0             none          1.0       16                 NaN 2.264 2.957 0.220        -0.175       0.754         0.631                 2.197               -0.017       0.980   1.000 -0.100  0.058                  0.006 no significant change
+hgb_monotone          shrunk_k14 sensitivity  baseline        shrunk       NaN      14.0             none          1.0       16                 NaN 2.337 3.035 0.178        -0.230       0.761         0.640                 2.289                0.075       0.323   1.000 -0.020  0.170                  0.013 no significant change
+
+== E7_summary.md ==
+# E7: does weighting help? (pmdata)
+
+Models: ridge, hgb_monotone (ridge and hgb_monotone, plus the best learner from E6: ridge). Each setting is compared with the same model's unweighted default (expanding personal baseline, no sample weights) on identical participant-held-out folds; 16 held-out participants (1 dataset run(s)). Calibration is off in E7, so AUROC ranks nights by predicted SE.
+
+How to read this. **Main** = the pre-declared settings (half-life H = 7 days, shrinkage k = 7, balanced weights, poor-night lambda in [1.0, 2.0]). **Sensitivity** = the other H / k values; they show how fragile the result is and are *not* pre-declared. No setting was chosen as a grid winner. MAE diff = setting minus default, negative = better. Holm-adjusted p is computed within each tier for each model (Wilcoxon signed-rank over participants).
+
+## Main result (pre-declared settings)
+
+### ridge
+
+| setting | MAE | MAE diff | CI lo | CI hi | Wilcoxon p | Holm p | AUROC SE<85 | AUROC diff | R2 | result |
+|---|---|---|---|---|---|---|---|---|---|---|
+| default | 2.192 |  |  |  |  |  | 0.776 |  | 0.261 | reference |
+| ewm_H7 | 2.198 | 0.016 | -0.014 | 0.049 | 0.3755 | 0.7509 | 0.790 | 0.014 | 0.267 | no significant change |
+| shrunk_k7 | 2.191 | -0.013 | -0.046 | 0.022 | 0.2114 | 0.6343 | 0.777 | 0.001 | 0.263 | no significant change |
+| balanced | 2.184 | -0.002 | -0.014 | 0.010 | 0.5966 | 0.7509 | 0.776 | 0.000 | 0.263 | no significant change |
+| poor_nights_lambda1 | 2.299 | 0.136 | 0.076 | 0.213 | 0.0002 | 0.0009 | 0.772 | -0.004 | 0.224 | hurt |
+| poor_nights_lambda2 | 2.436 | 0.290 | 0.191 | 0.412 | 0.0001 | 0.0005 | 0.769 | -0.007 | 0.161 | hurt |
+
+### hgb_monotone
+
+| setting | MAE | MAE diff | CI lo | CI hi | Wilcoxon p | Holm p | AUROC SE<85 | AUROC diff | R2 | result |
+|---|---|---|---|---|---|---|---|---|---|---|
+| default | 2.257 |  |  |  |  |  | 0.748 |  | 0.214 | reference |
+| ewm_H7 | 2.265 | -0.031 | -0.139 | 0.045 | 0.7820 | 1.0000 | 0.770 | 0.022 | 0.219 | no significant change |
+| shrunk_k7 | 2.285 | 0.012 | -0.056 | 0.090 | 0.9399 | 1.0000 | 0.760 | 0.012 | 0.206 | no significant change |
+| balanced | 2.292 | -0.003 | -0.103 | 0.064 | 0.4332 | 1.0000 | 0.734 | -0.014 | 0.192 | no significant change |
+| poor_nights_lambda1 | 2.393 | 0.212 | 0.105 | 0.342 | 0.0008 | 0.0031 | 0.735 | -0.013 | 0.158 | hurt |
+| poor_nights_lambda2 | 2.525 | 0.353 | 0.217 | 0.500 | 0.0004 | 0.0021 | 0.726 | -0.022 | 0.082 | hurt |
+
+## Sensitivity grid
+
+### ridge
+
+| setting | MAE | MAE diff | CI lo | CI hi | Wilcoxon p | Holm p | AUROC SE<85 | AUROC diff | R2 | result |
+|---|---|---|---|---|---|---|---|---|---|---|
+| default | 2.192 |  |  |  |  |  | 0.776 |  | 0.261 | reference |
+| ewm_H3 | 2.236 | 0.043 | 0.009 | 0.075 | 0.0443 | 0.2216 | 0.784 | 0.008 | 0.244 | no significant change |
+| ewm_H14 | 2.188 | 0.008 | -0.020 | 0.043 | 0.8999 | 1.0000 | 0.789 | 0.013 | 0.270 | no significant change |
+| ewm_H30 | 2.185 | 0.000 | -0.020 | 0.025 | 0.8209 | 1.0000 | 0.786 | 0.010 | 0.268 | no significant change |
+| shrunk_k3 | 2.182 | -0.018 | -0.041 | 0.006 | 0.0739 | 0.2957 | 0.777 | 0.000 | 0.269 | no significant change |
+| shrunk_k14 | 2.207 | -0.001 | -0.044 | 0.051 | 0.6322 | 1.0000 | 0.773 | -0.003 | 0.254 | no significant change |
+
+### hgb_monotone
+
+| setting | MAE | MAE diff | CI lo | CI hi | Wilcoxon p | Holm p | AUROC SE<85 | AUROC diff | R2 | result |
+|---|---|---|---|---|---|---|---|---|---|---|
+| default | 2.257 |  |  |  |  |  | 0.748 |  | 0.214 | reference |
+| ewm_H3 | 2.317 | 0.079 | 0.006 | 0.148 | 0.0335 | 0.1677 | 0.766 | 0.018 | 0.190 | no significant change |
+| ewm_H14 | 2.242 | 0.008 | -0.074 | 0.093 | 1.0000 | 1.0000 | 0.778 | 0.030 | 0.239 | no significant change |
+| ewm_H30 | 2.254 | 0.022 | -0.023 | 0.074 | 0.5619 | 1.0000 | 0.764 | 0.016 | 0.226 | no significant change |
+| shrunk_k3 | 2.264 | -0.017 | -0.100 | 0.058 | 0.9799 | 1.0000 | 0.754 | 0.006 | 0.220 | no significant change |
+| shrunk_k14 | 2.337 | 0.075 | -0.020 | 0.170 | 0.3225 | 1.0000 | 0.761 | 0.013 | 0.178 | no significant change |
+
+## In plain words
+
+- Settings that significantly lowered MAE (main tier): none.
+- Settings that significantly raised MAE (main tier): ridge / poor_nights_lambda1 (+0.136, Holm p = 0.0009); ridge / poor_nights_lambda2 (+0.290, Holm p = 0.0005); hgb_monotone / poor_nights_lambda1 (+0.212, Holm p = 0.0031); hgb_monotone / poor_nights_lambda2 (+0.353, Holm p = 0.0021).
+- Poor-night weights are expected to raise AUROC for SE < 85 and may cost MAE; both are in the tables. AUROC has no significance test here, so treat AUROC differences as descriptive.
+
+## Limitations and notes
+
+- Sensitivity-grid results must not be reported as pre-declared; if a grid value looks better than the main setting, that is a hypothesis for new data, not a finding.
+- Calibration (conformal intervals) is off in E7 to keep the runtime reasonable; coverage is therefore not reported.
+- Settings are varied one at a time against the default; combinations (e.g. EWM + poor-night weights) are not tested.
+- What-if curves and importances describe the model, not a causal effect of stress on sleep.
+
+
+Wrote 11 files to C:\Users\rkred\Downloads\stress2sleep\stress2sleep\results\pmdata in 694.0 s
+=== exit code 0 at Sat Nov 28 12:34:59 IST 2026 ===
+
+=== E6 OOF predictions started Sat Nov 28 12:34:59 IST 2026 ===
+  E6 [pmdata] seed=0 personal_baseline  MAE=2.171 R2=0.269 cov90=0.900 0s
+  E6 [pmdata] seed=0 last_night         MAE=2.844 R2=-0.236 cov90=0.900 0s
+  E6 [pmdata] seed=0 ridge              MAE=2.192 R2=0.261 cov90=0.897 1s
+  E6 [pmdata] seed=0 mixed_effects      MAE=2.510 R2=0.052 cov90=0.902 19s
+  E6 [pmdata] seed=0 mixed_effects_anchored MAE=2.181 R2=0.259 cov90=0.900 19s
+  E6 [pmdata] seed=0 random_forest      MAE=2.193 R2=0.265 cov90=0.901 42s
+  E6 [pmdata] seed=0 hgb_monotone       MAE=2.257 R2=0.214 cov90=0.907 32s
+  E6 [pmdata] seed=0 mlp                MAE=2.230 R2=0.236 cov90=0.905 12s
+  E6 [pmdata] seed=0 ensemble           MAE=2.205 R2=0.253 cov90=0.898 107s
+{"personal_baseline": [2.1706, true], "last_night": [2.8439, true], "ridge": [2.1919, true], "mixed_effects": [2.5101, true], "mixed_effects_anchored": [2.1813, true], "random_forest": [2.1934, true], "hgb_monotone": [2.257, true], "mlp": [2.2295, true], "ensemble": [2.205, true]}
+ALL REPRODUCED
+=== exit code 0 at Sat Nov 28 12:38:58 IST 2026 ===
+
+=== E8 E9 E10 started Sat Nov 28 12:38:58 IST 2026 ===
+# E8: person-specific stress sensitivity (pmdata)
+
+**Exploratory follow-up (not part of the pre-specified analysis plan).** Descriptive and in-sample (nothing is predicted, so there is no train/test split). It describes associations in these data, not a causal effect of stress on sleep.
+
+## Design
+
+- For each participant, the within-person OLS slope of next-night SE on today's stress (SE points per stress level; negative = more stress goes with lower SE, the expected direction). Days with both values only.
+- **Within-person permutation test** (primary, as specified): the person's stress values are shuffled among their own days 10,000 times; two-sided p. **Circular-shift test** (robustness): the stress series is rotated along the calendar (every non-zero shift, exact), which keeps the day-to-day autocorrelation of both series; a plain shuffle ignores that and can be too optimistic when both series drift slowly.
+- **Benjamini-Hochberg** across the 16 participants (false-discovery rate 0.05), separately for each test. A BH q below 0.05 is called significant.
+- **Stress variation:** the person's SD of stress on the analysed days, the number of levels used and the share of days on the most common level. Participants with SD < 0.5 stress levels are flagged 'low stress variation' (a descriptive threshold fixed before looking at the slopes).
+- **Minimum detectable slope:** 2.8 x the slope's standard error (about 80% power at the 5% level, assuming independent errors, so it is optimistic when nights are autocorrelated). Compare it with plausible effects of a few tenths of an SE point per level.
+
+## How much does each person's stress vary?
+
+| participant | days | mean stress | SD | levels used | share on most common level | min | max |
+|---|---|---|---|---|---|---|---|
+| p12 | 1 | 3.00 | 0.00 | 1 | 1.00 | 3 | 3 |
+| p02 | 94 | 2.98 | 0.15 | 2 | 0.98 | 2 | 3 |
+| p03 | 42 | 3.07 | 0.26 | 2 | 0.93 | 3 | 4 |
+| p01 | 137 | 3.12 | 0.33 | 2 | 0.88 | 3 | 4 |
+| p11 | 106 | 3.16 | 0.42 | 3 | 0.86 | 3 | 5 |
+| p13 | 34 | 3.77 | 0.48 | 5 | 0.76 | 2 | 4 |
+| p14 | 102 | 3.26 | 0.54 | 3 | 0.64 | 2 | 4 |
+| p15 | 92 | 2.47 | 0.64 | 4 | 0.58 | 1 | 4 |
+| p10 | 82 | 3.50 | 0.65 | 4 | 0.48 | 2 | 5 |
+| p16 | 29 | 2.86 | 0.69 | 4 | 0.62 | 2 | 5 |
+| p06 | 143 | 3.10 | 0.70 | 3 | 0.51 | 2 | 4 |
+| p07 | 127 | 2.71 | 0.75 | 5 | 0.45 | 1 | 4 |
+| p05 | 107 | 3.51 | 0.80 | 5 | 0.54 | 2 | 6 |
+| p08 | 95 | 2.85 | 0.84 | 4 | 0.37 | 1 | 4 |
+| p04 | 132 | 2.91 | 0.86 | 7 | 0.47 | 1 | 6 |
+| p09 | 91 | 3.30 | 0.95 | 4 | 0.34 | 2 | 5 |
+
+Across participants the stress SD ranges from 0.00 to 0.95 (median 0.64); 6 of 16 are flagged for low stress variation (p01, p02, p03, p11, p12, p13). Their slopes are less precise: the minimum detectable slope ranges from 0.71 to 7.14 SE points per level (median 1.17).
+
+## Results per participant
+
+| participant | stress SD | slope | SE | min. detectable (80%) | p (shuffle) | BH q | p (circular shift) | BH q (circ.) | mixed-model slope | low stress variation |
+|---|---|---|---|---|---|---|---|---|---|---|
+| p01 | 0.331 | -0.253 | 0.615 | 1.723 | 0.6735 | 0.930 | 0.6424 | 0.990 | -0.135 | yes |
+| p02 | 0.145 | 0.700 | 2.550 | 7.140 | 0.8129 | 0.967 | 0.8264 | 1.000 | -0.059 | yes |
+| p03 | 0.261 | 0.050 | 1.698 | 4.753 | 0.9787 | 1.000 | 0.9848 | 1.000 | -0.103 | yes |
+| p04 | 0.862 | -0.238 | 0.254 | 0.710 | 0.3513 | 0.930 | 0.3311 | 0.942 | -0.074 |  |
+| p05 | 0.804 | -0.269 | 0.347 | 0.973 | 0.4438 | 0.930 | 0.5298 | 0.942 | -0.155 |  |
+| p06 | 0.695 | -0.201 | 0.321 | 0.899 | 0.5344 | 0.930 | 0.4533 | 0.942 | -0.149 |  |
+| p07 | 0.749 | 0.071 | 0.363 | 1.016 | 0.8460 | 0.967 | 0.8966 | 1.000 | -0.074 |  |
+| p08 | 0.838 | -0.325 | 0.276 | 0.774 | 0.2457 | 0.930 | 0.3116 | 0.942 | -0.069 |  |
+| p09 | 0.949 | 0.312 | 0.408 | 1.141 | 0.4444 | 0.930 | 0.4964 | 0.942 | -0.021 |  |
+| p10 | 0.653 | 0.524 | 0.418 | 1.172 | 0.2107 | 0.930 | 0.1887 | 0.942 | -0.119 |  |
+| p11 | 0.417 | -0.206 | 0.478 | 1.339 | 0.6681 | 0.930 | 0.6807 | 0.990 | -0.143 | yes |
+| p12 | 0.000 |  |  |  | 1.0000 | 1.000 | 1.0000 | 1.000 | -0.104 | yes |
+| p13 | 0.479 | -0.596 | 0.973 | 2.725 | 0.5473 | 0.930 | 0.5111 | 0.942 | -0.083 | yes |
+| p14 | 0.544 | -0.528 | 0.639 | 1.790 | 0.4111 | 0.930 | 0.4741 | 0.942 | 0.016 |  |
+| p15 | 0.637 | -0.153 | 0.394 | 1.102 | 0.6975 | 0.930 | 0.8296 | 1.000 | -0.102 |  |
+| p16 | 0.693 | 0.497 | 0.439 | 1.230 | 0.2702 | 0.930 | 0.3840 | 0.942 | -0.078 |  |
+
+## Summary
+
+- **Significant after BH (shuffle test): 0 of 16**. Nominal p < 0.05 before correction: 0 of 16 (about 0.8 expected by chance alone).
+- **Significant after BH (circular-shift test): 0 of 16**.
+- **Direction:** 9 negative slopes and 6 positive slopes out of 15 (sign test p = 0.61). Among the significant ones: 0 negative, 0 positive.
+- **Sensitivity: BH among the 10 participants with adequate stress variation only:** 0 significant.
+
+## Comparison with the mixed model's random slopes
+
+Descriptive random-intercept + random-slope model on all participants (`se_next ~ stress centred on the person's own mean`, in-sample):
+
+- Average slope (fixed effect): -0.091 SE points per stress level.
+- Random-slope SD: 0.048 SE points per stress level; the estimate is at the boundary (intercept-slope correlation -1.00 is degenerate): the model finds essentially no between-person spread in slopes.
+- Spread of the per-person OLS slopes: SD 0.390, against a typical standard error of 0.914 per person. Heterogeneity test across the 15 people with a slope (Cochran's Q = 7.6, p = 0.91); DerSimonian-Laird estimate of the real between-person SD of slopes: 0.000. The two analyses agree: the person-to-person differences in OLS slopes are no larger than their sampling noise.
+- The mixed model's person slopes have SD 0.046 (it shrinks every person towards the average), so they are nearly identical; a rank correlation with the OLS slopes would not be informative.
+- For reference, the pre-specified `mixed_effects` model in E6 (anchored target, random slope on `stress_dev`, refitted in each leave-one-participant-out fold) estimated a random-slope SD of 0.746 SE points per stress level on average (range 0.085 to 2.369). The two are not directly comparable (different target and per-fold refits) but are both small relative to the noise.
+
+## Limitations
+
+- Exploratory and not pre-declared. With 16 people and about 100 days each, a per-person test has little power for the effect sizes in E10 (see the minimum detectable slopes); 'not significant' means not enough evidence for that person, not 'no effect'.
+- Naive standard errors and the shuffle test assume exchangeable days. The circular-shift test is the autocorrelation-aware check; where the two disagree, trust the circular-shift result.
+- People with almost constant stress cannot show an effect whatever their true sensitivity; their non-significance says nothing about them.
+- Slopes describe association in these data; they are not causal effects, and the what-if curves of the main model describe the model, not causation.
+
+calibrated effect_scale per target gain: {0.0: 0.0, 0.25: 0.131, 0.5: 0.265, 1.0: 0.538, 1.5: 0.82}
+# E10: calibrated power analysis (pmdata)
+
+**Exploratory follow-up (not part of the pre-specified analysis plan).**
+
+## Question
+
+If stress really changed next-night sleep efficiency by a given amount in a study like PMData (same number of people, days, stress and SE variability), how often would the project's pipeline - ridge, leave-one-participant-out, within-person stress permutation test - report an effect that beats the permutation null? Power = share of simulated studies with permutation p <= 0.05.
+
+## Setup
+
+- Synthetic structural model calibrated to **all** PMData participants (`calibrate_from_real`). This is a study-design calculation, not a held-out evaluation, so using all of PMData for calibration is intended. Calibrated values: 16 participants x 102 days, mean stress 3.09 (within-person SD 0.66, AR 0.24), mean SE 87.4 (between-person SD 1.84), night-noise SD 0.22.
+- The stress effect is set separately for each effect size so that the model's own true gain (SE points gained if today's stress were one level lower, averaged over days with stress >= 2) equals the target. The 'realised true gain' column is the average actually obtained in the simulated studies.
+- 20 simulated studies per effect size, ridge only, 19 within-person permutations, leave-one-participant-out. The same 20 data seeds are used for every effect size, so differences between rows are not simulation noise.
+
+## Result
+
+| target gain (SE pts per level) | effect_scale | realised true gain | sims | detected | power | CI lo | CI hi | mean est. gain (ridge) | mean null gain |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.000 | 0.000 | 0.000 | 20 | 2 | 0.10 | 0.03 | 0.30 | 0.012 | -0.003 |
+| 0.250 | 0.131 | 0.257 | 20 | 14 | 0.70 | 0.48 | 0.85 | 0.268 | -0.002 |
+| 0.500 | 0.265 | 0.515 | 20 | 20 | 1.00 | 0.84 | 1.00 | 0.529 | -0.000 |
+| 1.000 | 0.538 | 1.028 | 20 | 20 | 1.00 | 0.84 | 1.00 | 1.064 | 0.002 |
+| 1.500 | 0.820 | 1.542 | 20 | 20 | 1.00 | 0.84 | 1.00 | 1.618 | 0.004 |
+
+CI = 95% Wilson interval for the power. With 20 simulations these intervals are wide (roughly +/- 0.2 around 50%), so read the table as a rough dose-response, not as exact power values.
+
+**Smallest effect detected in at least 80% of simulated studies: 0.50 SE points per stress level** (first grid value with power >= 0.80); linear interpolation between grid values puts the 80% point near 0.33.
+
+False-positive rate at effect 0: 2 of 20 simulated studies (0.10; a valid test is expected near or below 0.05, and with only 20 simulations this is a rough check). With 19 permutations the smallest possible p-value is 0.05, so 'detected' at effect 0 is expected in about 1 of 20 studies (0.05); getting 2 or more of 20 at that rate is not unusual (binomial p = 0.26), so this is no evidence of an inflated false-positive rate. 'Detected' means the observed gain exceeded all 19 permuted gains.
+
+For context: on the real PMData the ridge model's estimated gain was -0.017 SE points per level (permutation p = 0.55). In these simulations the ridge estimate is on average 1.04 times the true gain, so it is not systematically shrunk or inflated under this model, and an estimate of -0.02 is closest to the zero-effect row.
+
+Reading the PMData null with this table: under the model's assumptions, a true effect of about 0.5 SE points per stress level or more would almost always have been detected, so such an effect is unlikely; an effect around or below 0.33 (where power drops under 80%) is not excluded by 16 people.
+
+## How to read this
+
+- A non-significant PMData result is only informative about effects the design could have detected. Effects smaller than the 80%-power point above cannot be ruled out by the PMData null result.
+- Power depends on the model's assumptions (linear effect, the same effect for everyone, the calibrated stress and SE variability). A person-specific or non-linear effect would change it.
+- The calibration uses PMData's marginal distributions only; the real within-person stress -> SE slope in PMData was close to zero, which is why the effect size is set by hand on a grid.
+- Exploratory follow-up: the effect-size grid was fixed in NEXT_STEPS before results existed, but this analysis itself was not part of the pre-specified plan.
+
+report hours: 75% between 05 and 12; after-wake share 0.949
+# E9: both directions (pmdata)
+
+**Exploratory follow-up (not part of the pre-specified analysis plan).** Added after the main results were known; treat everything here as hypothesis-generating.
+
+## 1. When is stress reported? (checked before running anything)
+
+`effective_time_frame` in `wellness.csv`, converted to local time (Europe/Oslo); 1747 reports from 16 participants.
+
+- Median report time 9.2 h; **75% of reports are between 05:00 and 12:00**, 14% between 12:00 and 18:00 and 11% in the evening or night (18:00 to 05:00).
+- Busiest hours: 09:00 (29%), 08:00 (13%), 07:00 (13%).
+- On 1422 days with both a report and a night that ended that morning, the earliest report was made **after** the wake-up time on 94.9% of days (median gap 1.4 h after waking; 5th percentile -0.0 h).
+- On 1425 days with a report and that evening's night, the latest report was made before going to bed on 99.4% of days.
+
+So stress is mostly a morning report. For direction B (last night's SE -> the next day's stress) the night has almost always ended before the report, so using it is not a look into the future; the exceptions are handled by the sensitivity runs below, which keep only days where the order demonstrably holds. Hour histogram: `E9_hours.csv`; per participant: `E9_hours_by_participant.csv`.
+
+## 2. Design
+
+Both directions use the same machinery: leave-one-participant-out folds (identical for all four models within a direction), the project's ridge (median imputation, standardisation, alpha = 1, fitted on the training participants only), per-participant MAE, paired Wilcoxon over participants and a 2,000-resample participant bootstrap. The question in each direction is whether the *other* variable adds anything beyond the person's own history.
+
+- **A: today's stress -> tonight's SE.** Target: SE of the night day d -> d+1. Controls: SE baseline (past nights) and last night's SE. Predictor added: today's stress.
+- **B: tonight's SE -> tomorrow's stress.** Target: stress reported on day d+1. Controls: the person's mean stress on days before d and today's stress. Predictor added: SE of the night d -> d+1 (which ends the morning of d+1).
+
+Rows are participant-days with the target and the predictor present, so the analyses use different row sets:
+
+| analysis | rows | participants |
+|---|---|---|
+| A: today's stress -> tonight's SE | 1414 | 16 |
+| B: tonight's SE -> tomorrow's stress | 1218 | 16 |
+| A (sensitivity: stress reported before bedtime) | 1405 | 16 |
+| B (sensitivity: next-day report after waking) | 1164 | 16 |
+
+## 3. Results
+
+MAE is in SE points for A and in stress levels (1-5) for B, so it is not comparable across directions. 'Pooled' averages over all rows; 'mean over participants' averages each person's MAE (the unit of the tests), so the two can rank models differently when people contribute different numbers of days.
+
+| direction | model | MAE (pooled) | MAE (mean over participants) |
+|---|---|---|---|
+| A: today's stress -> tonight's SE | population_mean | 2.698 | 2.531 |
+| A: today's stress -> tonight's SE | personal_baseline | 2.171 | 2.127 |
+| A: today's stress -> tonight's SE | ridge_controls_only | 2.179 | 2.109 |
+| A: today's stress -> tonight's SE | ridge_controls_plus_predictor | 2.181 | 2.112 |
+| B: tonight's SE -> tomorrow's stress | population_mean | 0.510 | 0.546 |
+| B: tonight's SE -> tomorrow's stress | personal_baseline | 0.522 | 0.532 |
+| B: tonight's SE -> tomorrow's stress | ridge_controls_only | 0.479 | 0.499 |
+| B: tonight's SE -> tomorrow's stress | ridge_controls_plus_predictor | 0.478 | 0.497 |
+| A (sensitivity: stress reported before bedtime) | population_mean | 2.707 | 2.537 |
+| A (sensitivity: stress reported before bedtime) | personal_baseline | 2.174 | 2.130 |
+| A (sensitivity: stress reported before bedtime) | ridge_controls_only | 2.184 | 2.114 |
+| A (sensitivity: stress reported before bedtime) | ridge_controls_plus_predictor | 2.185 | 2.116 |
+| B (sensitivity: next-day report after waking) | population_mean | 0.499 | 0.541 |
+| B (sensitivity: next-day report after waking) | personal_baseline | 0.507 | 0.523 |
+| B (sensitivity: next-day report after waking) | ridge_controls_only | 0.461 | 0.488 |
+| B (sensitivity: next-day report after waking) | ridge_controls_plus_predictor | 0.459 | 0.486 |
+
+Paired tests over participants (negative MAE diff = the added variable helps). The primary comparison is 'vs ridge_controls_only', Holm-adjusted over the two main directions; the comparison with the personal baseline is secondary; sensitivity runs are not in the Holm family.
+
+| direction | comparison | MAE diff | CI lo | CI hi | Wilcoxon p | Holm p (primary) |
+|---|---|---|---|---|---|---|
+| A: today's stress -> tonight's SE | ridge_controls_plus_predictor vs ridge_controls_only | 0.002 | 0.000 | 0.005 | 0.4637 | 0.4637 |
+| A: today's stress -> tonight's SE | ridge_controls_plus_predictor vs personal_baseline | -0.015 | -0.068 | 0.022 | 0.7436 |  |
+| B: tonight's SE -> tomorrow's stress | ridge_controls_plus_predictor vs ridge_controls_only | -0.002 | -0.006 | 0.002 | 0.1754 | 0.3507 |
+| B: tonight's SE -> tomorrow's stress | ridge_controls_plus_predictor vs personal_baseline | -0.035 | -0.067 | -0.001 | 0.0386 |  |
+| A (sensitivity: stress reported before bedtime) | ridge_controls_plus_predictor vs ridge_controls_only | 0.002 | 0.000 | 0.004 | 0.2979 |  |
+| A (sensitivity: stress reported before bedtime) | ridge_controls_plus_predictor vs personal_baseline | -0.015 | -0.069 | 0.022 | 0.8209 |  |
+| B (sensitivity: next-day report after waking) | ridge_controls_plus_predictor vs ridge_controls_only | -0.002 | -0.005 | 0.002 | 0.2979 |  |
+| B (sensitivity: next-day report after waking) | ridge_controls_plus_predictor vs personal_baseline | -0.036 | -0.067 | -0.004 | 0.0214 |  |
+
+Descriptive within-person association (each variable centred on the participant's own mean; OLS with the controls; participant bootstrap CI; complete cases only; units are target units per predictor unit: SE points per stress level for A, stress levels per SE point for B):
+
+| direction | within-person slope | CI lo | CI hi | standardised | rows | participants |
+|---|---|---|---|---|---|---|
+| A: today's stress -> tonight's SE | -0.069 | -0.220 | 0.098 | -0.017 | 1317 | 15 |
+| B: tonight's SE -> tomorrow's stress | -0.015 | -0.028 | -0.001 | -0.061 | 1206 | 16 |
+| A (sensitivity: stress reported before bedtime) | -0.059 | -0.214 | 0.103 | -0.014 | 1309 | 15 |
+| B (sensitivity: next-day report after waking) | -0.014 | -0.027 | -0.000 | -0.057 | 1155 | 16 |
+
+## 4. Plain-language reading
+
+- **A: today's stress -> tonight's SE**: the other variable does not add detectable predictive value beyond the person's own history (a tie, so the simpler model is preferred): MAE difference +0.002 (95% CI +0.000 to +0.005), Holm p = 0.464. Within-person association -0.069 SE points per stress level (95% CI -0.220 to +0.098; standardised -0.02); the interval includes zero.
+- **B: tonight's SE -> tomorrow's stress**: the other variable does not add detectable predictive value beyond the person's own history (a tie, so the simpler model is preferred): MAE difference -0.002 (95% CI -0.006 to +0.002), Holm p = 0.351. Within-person association -0.015 stress levels per SE point (95% CI -0.028 to -0.001; standardised -0.06); the interval excludes zero. The in-sample association is distinguishable from zero but too small to improve out-of-sample prediction, so it is a weak hint at most.
+- **A (sensitivity: stress reported before bedtime)**: the other variable does not add detectable predictive value beyond the person's own history (a tie, so the simpler model is preferred): MAE difference +0.002 (95% CI +0.000 to +0.004), Wilcoxon p = 0.298 (sensitivity run, not in the Holm family). Within-person association -0.059 SE points per stress level (95% CI -0.214 to +0.103; standardised -0.01); the interval includes zero.
+- **B (sensitivity: next-day report after waking)**: the other variable does not add detectable predictive value beyond the person's own history (a tie, so the simpler model is preferred): MAE difference -0.002 (95% CI -0.005 to +0.002), Wilcoxon p = 0.298 (sensitivity run, not in the Holm family). Within-person association -0.014 stress levels per SE point (95% CI -0.027 to -0.000; standardised -0.06); the interval excludes zero. The in-sample association is distinguishable from zero but too small to improve out-of-sample prediction, so it is a weak hint at most.
+
+## 5. Limitations
+
+- Exploratory and not pre-declared; two directions and two sensitivity runs were looked at, so a single small p-value would be a hint, not a finding.
+- An association in either direction does not say which variable drives the other. Stress and SE are autocorrelated, and a shared third factor (illness, workload, weekday) can create both directions.
+- Report times are timestamps of the app entry; the content may refer to the previous day or the whole day. Stress is a single self-rating on a 1-5 scale.
+- 16 participants is a small number of units; ties mean 'not enough evidence', not 'no effect'.
+- The what-if curves of the main model describe the model, not causation; nothing here changes that.
+
+=== exit code 0 at Sat Nov 28 12:44:11 IST 2026 ===
+
+=== what-if curves started Sat Nov 28 12:44:11 IST 2026 ===
+wrote C:\Users\rkred\Downloads\stress2sleep\stress2sleep\results\pmdata\whatif_curves.csv for p06 (143 days)
+participant_id        model             model_label  stress_level  pred_se_mean  pred_se_q10  pred_se_q90  n_days
+           p06          hgb Boosting, unconstrained           1.0         87.96        86.27        89.36     143
+           p06          hgb Boosting, unconstrained           2.0         88.56        86.43        90.16     143
+           p06          hgb Boosting, unconstrained           3.0         88.80        87.43        90.01     143
+           p06          hgb Boosting, unconstrained           4.0         89.09        87.81        90.03     143
+           p06          hgb Boosting, unconstrained           5.0         88.97        87.93        90.17     143
+           p06 hgb_monotone      Boosting, monotone           1.0         89.67        87.94        90.82     143
+           p06 hgb_monotone      Boosting, monotone           2.0         89.47        87.94        90.64     143
+           p06 hgb_monotone      Boosting, monotone           3.0         88.92        87.40        89.99     143
+           p06 hgb_monotone      Boosting, monotone           4.0         88.72        87.29        89.79     143
+           p06 hgb_monotone      Boosting, monotone           5.0         88.35        87.09        89.23     143
+=== exit code 0 at Sat Nov 28 12:44:16 IST 2026 ===
+
+=== SHAP started Sat Nov 28 12:44:16 IST 2026 ===
+wrote shap_beeswarm_random_forest.png
+wrote shap_beeswarm_random_forest.pdf
+wrote shap_bar_random_forest.png
+wrote shap_bar_random_forest.pdf
+wrote shap_beeswarm_ridge.png
+wrote shap_beeswarm_ridge.pdf
+wrote shap_bar_ridge.png
+wrote shap_bar_ridge.pdf
+# SHAP explanation (PMData)
+
+**Descriptive explanation: Describes the model, not causation.** SHAP shows how the fitted model uses its inputs on the rows it was fitted on; it does not say what would happen if someone's stress changed, and a large value does not mean the feature affects sleep.
+
+- Models: random forest (lowest MAE of the five learners in E6, though not significantly better than the personal baseline there) with `TreeExplainer`, and ridge with `LinearExplainer`. Both fitted on all 16 PMData participants (1414 labelled nights), E6 settings, and explained on the same rows (in-sample, descriptive).
+- The models predict the anchored target (SE minus the personal baseline), so SHAP values are in SE points relative to the baseline. Missing-value indicators the pipeline adds appear as `missing: ...` rows.
+- Figures: `results/figures/shap_beeswarm_*.png|pdf` (beeswarm) and `shap_bar_*.png|pdf` (mean |SHAP|); values in `results/figures/shap_mean_abs.csv`; block comparison in `results/pmdata/SHAP_block_comparison.csv`.
+
+## Top features by mean |SHAP|
+
+Random forest:
+
+| rank | feature | mean |SHAP| | share |
+|---|---|---|---|
+| 1 | Personal SE baseline | 0.204 | 0.30 |
+| 2 | Stress z-score (own history) | 0.142 | 0.21 |
+| 3 | Stress vs own past average | 0.123 | 0.18 |
+| 4 | Stress, 3-day mean | 0.054 | 0.08 |
+| 5 | Stress change vs yesterday | 0.052 | 0.08 |
+
+Ridge:
+
+| rank | feature | mean |SHAP| | share |
+|---|---|---|---|
+| 1 | Stress change vs yesterday | 0.216 | 0.26 |
+| 2 | Personal SE baseline | 0.194 | 0.23 |
+| 3 | Stress vs own past average | 0.126 | 0.15 |
+| 4 | Stress yesterday | 0.121 | 0.15 |
+| 5 | Stress, 3-day mean | 0.080 | 0.10 |
+
+## Comparison with the existing block permutation importance
+
+| model | block | SHAP, learned part | SHAP, incl. baseline anchor | permutation MAE increase | rank SHAP (baseline incl. anchor) | rank permutation |
+|---|---|---|---|---|---|---|
+| Random forest | personal SE baseline | 0.204 | 1.519 | 0.914 | 1 | 1 |
+| Random forest | today's stress features | 0.279 | - | 0.133 | 2 | 2 |
+| Random forest | yesterday's stress | 0.038 | - | 0.013 | 3 | 3 |
+| Ridge | personal SE baseline | 0.194 | 1.447 | 0.786 | 1 | 1 |
+| Ridge | today's stress features | 0.285 | - | 0.032 | 2 | 2 |
+| Ridge | yesterday's stress | 0.128 | - | 0.019 | 3 | 3 |
+
+Permutation importance is the existing in-sample block importance (`app.pipeline.IMPORTANCE_BLOCKS`, 10 repeats): MAE increase when a block is shuffled. SHAP columns are the block's mean |summed SHAP|; the 'incl. baseline anchor' column adds the anchor's deviation from its mean, which is what the permutation importance of the baseline block implicitly shuffles.
+
+At block level the two methods rank the inputs identically for both models (random forest: personal SE baseline > today's stress features > yesterday's stress; ridge: personal SE baseline > today's stress features > yesterday's stress). The baseline block only comes first because shuffling it also shuffles the baseline the target is anchored to; if only the part the model learns is counted (the first SHAP column), today's stress features (0.28 SE points mean |SHAP|) carry more of the learned signal than the baseline feature (0.20), but both are small next to the typical error of about 2 SE points. Within the stress features the models disagree on which single feature matters most (Random forest: stress z-score (own history); Ridge: stress change vs yesterday); the stress features overlap heavily (for example the z-score is the deviation from one's own average divided by a person-specific SD), so the credit is split differently by each model, feature-level ranks are unstable and the block-level comparison is the more trustworthy one.
+
+=== exit code 0 at Sat Nov 28 12:44:30 IST 2026 ===
+
+=== outlier note started Sat Nov 28 12:44:30 IST 2026 ===
+{
+ "participant": "p09",
+ "wellness_reports": 102,
+ "sleep_logs_total": 142,
+ "daily_rows": 102,
+ "nights_with_se_next": 91,
+ "labelled_nights": 91,
+ "labelled_se": [
+  84.0,
+  84.0,
+  78.4,
+  84.0,
+  82.5,
+  86.9,
+  85.3,
+  84.9,
+  85.5,
+  84.7,
+  81.4,
+  82.5,
+  85.8,
+  80.4,
+  81.1,
+  84.8,
+  84.4,
+  78.7,
+  89.9,
+  81.5,
+  76.5,
+  84.9,
+  79.4,
+  83.4,
+  83.8,
+  86.4,
+  89.9,
+  85.3,
+  82.7,
+  90.4,
+  86.4,
+  90.3,
+  86.4,
+  88.2,
+  84.3,
+  86.8,
+  83.8,
+  89.4,
+  84.8,
+  84.4,
+  89.2,
+  80.4,
+  83.2,
+  87.5,
+  87.9,
+  85.8,
+  82.4,
+  88.8,
+  76.7,
+  84.4,
+  84.6,
+  84.5,
+  77.4,
+  89.6,
+  88.5,
+  84.4,
+  85.8,
+  96.0,
+  84.7,
+  87.3,
+  94.9,
+  80.6,
+  81.5,
+  77.8,
+  85.0,
+  85.5,
+  81.7,
+  84.0,
+  85.8,
+  88.9,
+  83.8,
+  87.4,
+  80.3,
+  80.7,
+  88.7,
+  82.5,
+  80.2,
+  89.2,
+  82.7,
+  77.9,
+  81.8,
+  86.9,
+  87.5,
+  83.5,
+  85.8,
+  87.4,
+  84.1,
+  83.2,
+  87.0,
+  81.7,
+  82.1
+ ],
+ "labelled_dates": [
+  "2019-11-15",
+  "2019-11-16",
+  "2019-11-17",
+  "2019-11-18",
+  "2019-11-19",
+  "2019-11-20",
+  "2019-11-21",
+  "2019-11-22",
+  "2019-11-23",
+  "2019-11-25",
+  "2019-11-27",
+  "2019-11-28",
+  "2019-11-29",
+  "2019-12-01",
+  "2019-12-02",
+  "2019-12-03",
+  "2019-12-04",
+  "2019-12-05",
+  "2019-12-06",
+  "2019-12-07",
+  "2019-12-08",
+  "2019-12-09",
+  "2019-12-10",
+  "2019-12-11",
+  "2019-12-12",
+  "2019-12-13",
+  "2019-12-14",
+  "2019-12-15",
+  "2019-12-17",
+  "2019-12-18",
+  "2019-12-21",
+  "2019-12-22",
+  "2019-12-23",
+  "2019-12-25",
+  "2019-12-26",
+  "2019-12-27",
+  "2019-12-28",
+  "2019-12-29",
+  "2019-12-31",
+  "2020-01-03",
+  "2020-01-07",
+  "2020-01-08",
+  "2020-01-10",
+  "2020-01-11",
+  "2020-01-12",
+  "2020-01-13",
+  "2020-01-14",
+  "2020-01-15",
+  "2020-01-16",
+  "2020-01-17",
+  "2020-01-18",
+  "2020-01-19",
+  "2020-01-20",
+  "2020-01-23",
+  "2020-01-24",
+  "2020-01-25",
+  "2020-01-26",
+  "2020-01-27",
+  "2020-02-01",
+  "2020-02-02",
+  "2020-02-03",
+  "2020-02-05",
+  "2020-02-06",
+  "2020-02-09",
+  "2020-02-10",
+  "2020-02-11",
+  "2020-02-12",
+  "2020-02-13",
+  "2020-02-14",
+  "2020-02-20",
+  "2020-02-23",
+  "2020-02-24",
+  "2020-02-25",
+  "2020-02-26",
+  "2020-02-28",
+  "2020-02-29",
+  "2020-03-01",
+  "2020-03-02",
+  "2020-03-03",
+  "2020-03-04",
+  "2020-03-05",
+  "2020-03-06",
+  "2020-03-07",
+  "2020-03-08",
+  "2020-03-10",
+  "2020-03-19",
+  "2020-03-20",
+  "2020-03-21",
+  "2020-03-24",
+  "2020-03-25",
+  "2020-03-30"
+ ],
+ "other_participants_labelled_nights_min_median_max": [
+  1,
+  95,
+  143
+ ],
+ "logs_starting_between_08_and_18": 4,
+ "logs_overnight": 126,
+ "personal_baseline_predictions": [
+  {
+   "date": "2019-11-15",
+   "se_next": 83.96947,
+   "pred": 96.1039
+  },
+  {
+   "date": "2019-11-16",
+   "se_next": 83.97436,
+   "pred": 90.03668
+  },
+  {
+   "date": "2019-11-17",
+   "se_next": 78.36879,
+   "pred": 88.01591
+  },
+  {
+   "date": "2019-11-18",
+   "se_next": 83.95639,
+   "pred": 85.60413
+  },
+  {
+   "date": "2019-11-19",
+   "se_next": 82.46575,
+   "pred": 85.27458
+  },
+  {
+   "date": "2019-11-20",
+   "se_next": 86.87259,
+   "pred": 84.80644
+  },
+  {
+   "date": "2019-11-21",
+   "se_next": 85.29946,
+   "pred": 85.10161
+  },
+  {
+   "date": "2019-11-22",
+   "se_next": 84.8537,
+   "pred": 85.12634
+  },
+  {
+   "date": "2019-11-23",
+   "se_next": 85.50186,
+   "pred": 85.09604
+  },
+  {
+   "date": "2019-11-25",
+   "se_next": 84.66258,
+   "pred": 85.26413
+  },
+  {
+   "date": "2019-11-27",
+   "se_next": 81.37045,
+   "pred": 85.33812
+  },
+  {
+   "date": "2019-11-28",
+   "se_next": 82.49158,
+   "pred": 85.00748
+  },
+  {
+   "date": "2019-11-29",
+   "se_next": 85.83878,
+   "pred": 84.81395
+  },
+  {
+   "date": "2019-12-01",
+   "se_next": 80.41667,
+   "pred": 84.88715
+  },
+  {
+   "date": "2019-12-02",
+   "se_next": 81.12245,
+   "pred": 84.58912
+  },
+  {
+   "date": "2019-12-03",
+   "se_next": 84.81308,
+   "pred": 84.37246
+  },
+  {
+   "date": "2019-12-04",
+   "se_next": 84.38395,
+   "pred": 84.39837
+  },
+  {
+   "date": "2019-12-05",
+   "se_next": 78.68852,
+   "pred": 84.39757
+  },
+  {
+   "date": "2019-12-06",
+   "se_next": 89.94638,
+   "pred": 84.0971
+  },
+  {
+   "date": "2019-12-07",
+   "se_next": 81.52542,
+   "pred": 84.38956
+  },
+  {
+   "date": "2019-12-08",
+   "se_next": 76.5343,
+   "pred": 84.25317
+  },
+  {
+   "date": "2019-12-09",
+   "se_next": 84.91322,
+   "pred": 83.90232
+  },
+  {
+   "date": "2019-12-10",
+   "se_next": 79.37743,
+   "pred": 83.94627
+  },
+  {
+   "date": "2019-12-11",
+   "se_next": 83.38558,
+   "pred": 83.7559
+  },
+  {
+   "date": "2019-12-12",
+   "se_next": 83.84798,
+   "pred": 83.74109
+  },
+  {
+   "date": "2019-12-13",
+   "se_next": 86.44986,
+   "pred": 83.7452
+  },
+  {
+   "date": "2019-12-14",
+   "se_next": 89.89362,
+   "pred": 83.84537
+  },
+  {
+   "date": "2019-12-15",
+   "se_next": 85.29862,
+   "pred": 84.06138
+  },
+  {
+   "date": "2019-12-17",
+   "se_next": 82.7044,
+   "pred": 84.09582
+  },
+  {
+   "date": "2019-12-18",
+   "se_next": 90.38817,
+   "pred": 84.04944
+  },
+  {
+   "date": "2019-12-21",
+   "se_next": 86.41975,
+   "pred": 84.43086
+  },
+  {
+   "date": "2019-12-22",
+   "se_next": 90.27778,
+   "pred": 84.49113
+  },
+  {
+   "date": "2019-12-23",
+   "se_next": 86.35887,
+   "pred": 84.66132
+  },
+  {
+   "date": "2019-12-25",
+   "se_next": 88.19444,
+   "pred": 84.73497
+  },
+  {
+   "date": "2019-12-26",
+   "se_next": 84.27788,
+   "pred": 84.83107
+  },
+  {
+   "date": "2019-12-27",
+   "se_next": 86.81948,
+   "pred": 84.81611
+  },
+  {
+   "date": "2019-12-28",
+   "se_next": 83.77425,
+   "pred": 84.86884
+  },
+  {
+   "date": "2019-12-29",
+   "se_next": 89.39791,
+   "pred": 84.84077
+  },
+  {
+   "date": "2019-12-31",
+   "se_next": 84.82143,
+   "pred": 84.9547
+  },
+  {
+   "date": "2020-01-03",
+   "se_next": 84.35583,
+   "pred": 84.87599
+  },
+  {
+   "date": "2020-01-07",
+   "se_next": 89.21569,
+   "pred": 84.80438
+  },
+  {
+   "date": "2020-01-08",
+   "se_next": 80.36952,
+   "pred": 84.90463
+  },
+  {
+   "date": "2020-01-10",
+   "se_next": 83.21513,
+   "pred": 84.84954
+  },
+  {
+   "date": "2020-01-11",
+   "se_next": 87.5,
+   "pred": 84.81401
+  },
+  {
+   "date": "2020-01-12",
+   "se_next": 87.90932,
+   "pred": 84.87116
+  },
+  {
+   "date": "2020-01-13",
+   "se_next": 85.77878,
+   "pred": 84.93445
+  },
+  {
+   "date": "2020-01-14",
+   "se_next": 82.39437,
+   "pred": 84.95168
+  },
+  {
+   "date": "2020-01-15",
+   "se_next": 88.7619,
+   "pred": 84.90054
+  },
+  {
+   "date": "2020-01-16",
+   "se_next": 76.69903,
+   "pred": 84.97625
+  },
+  {
+   "date": "2020-01-17",
+   "se_next": 84.36975,
+   "pred": 84.81707
+  },
+  {
+   "date": "2020-01-18",
+   "se_next": 84.58781,
+   "pred": 84.80863
+  },
+  {
+   "date": "2020-01-19",
+   "se_next": 84.54774,
+   "pred": 84.80454
+  },
+  {
+   "date": "2020-01-20",
+   "se_next": 77.35849,
+   "pred": 84.79987
+  },
+  {
+   "date": "2020-01-23",
+   "se_next": 89.64401,
+   "pred": 84.79987
+  },
+  {
+   "date": "2020-01-24",
+   "se_next": 88.50103,
+   "pred": 84.88638
+  },
+  {
+   "date": "2020-01-25",
+   "se_next": 84.44924,
+   "pred": 84.94979
+  },
+  {
+   "date": "2020-01-26",
+   "se_next": 85.81395,
+   "pred": 84.94116
+  },
+  {
+   "date": "2020-01-27",
+   "se_next": 95.98214,
+   "pred": 84.95595
+  },
+  {
+   "date": "2020-02-01",
+   "se_next": 84.68271,
+   "pred": 84.86569
+  },
+  {
+   "date": "2020-02-02",
+   "se_next": 87.33906,
+   "pred": 84.86269
+  },
+  {
+   "date": "2020-02-03",
+   "se_next": 94.87179,
+   "pred": 84.90263
+  },
+  {
+   "date": "2020-02-05",
+   "se_next": 80.64516,
+   "pred": 84.89708
+  },
+  {
+   "date": "2020-02-06",
+   "se_next": 81.45833,
+   "pred": 84.83064
+  },
+  {
+   "date": "2020-02-09",
+   "se_next": 77.83784,
+   "pred": 84.62654
+  },
+  {
+   "date": "2020-02-10",
+   "se_next": 84.9711,
+   "pred": 84.52522
+  },
+  {
+   "date": "2020-02-11",
+   "se_next": 85.50489,
+   "pred": 84.53178
+  },
+  {
+   "date": "2020-02-12",
+   "se_next": 81.74807,
+   "pred": 84.54588
+  },
+  {
+   "date": "2020-02-13",
+   "se_next": 83.99015,
+   "pred": 84.50591
+  },
+  {
+   "date": "2020-02-14",
+   "se_next": 85.75269,
+   "pred": 84.49865
+  },
+  {
+   "date": "2020-02-20",
+   "se_next": 88.91051,
+   "pred": 84.46642
+  },
+  {
+   "date": "2020-02-23",
+   "se_next": 83.81643,
+   "pred": 84.53464
+  },
+  {
+   "date": "2020-02-24",
+   "se_next": 87.36617,
+   "pred": 84.52506
+  },
+  {
+   "date": "2020-02-25",
+   "se_next": 80.33827,
+   "pred": 84.56244
+  },
+  {
+   "date": "2020-02-26",
+   "se_next": 80.69444,
+   "pred": 84.50758
+  },
+  {
+   "date": "2020-02-28",
+   "se_next": 88.7218,
+   "pred": 84.50758
+  },
+  {
+   "date": "2020-02-29",
+   "se_next": 82.53359,
+   "pred": 84.56161
+  },
+  {
+   "date": "2020-03-01",
+   "se_next": 80.16032,
+   "pred": 84.53594
+  },
+  {
+   "date": "2020-03-02",
+   "se_next": 89.17379,
+   "pred": 84.48125
+  },
+  {
+   "date": "2020-03-03",
+   "se_next": 82.74648,
+   "pred": 84.53918
+  },
+  {
+   "date": "2020-03-04",
+   "se_next": 77.85714,
+   "pred": 84.51732
+  },
+  {
+   "date": "2020-03-05",
+   "se_next": 81.78138,
+   "pred": 84.43707
+  },
+  {
+   "date": "2020-03-06",
+   "se_next": 86.86869,
+   "pred": 84.40546
+  },
+  {
+   "date": "2020-03-07",
+   "se_next": 87.47153,
+   "pred": 84.43444
+  },
+  {
+   "date": "2020-03-08",
+   "se_next": 83.50168,
+   "pred": 84.46975
+  },
+  {
+   "date": "2020-03-10",
+   "se_next": 85.80858,
+   "pred": 84.46975
+  },
+  {
+   "date": "2020-03-19",
+   "se_next": 87.35043,
+   "pred": 84.47003
+  },
+  {
+   "date": "2020-03-20",
+   "se_next": 84.12371,
+   "pred": 84.50239
+  },
+  {
+   "date": "2020-03-21",
+   "se_next": 83.24675,
+   "pred": 84.49818
+  },
+  {
+   "date": "2020-03-24",
+   "se_next": 87.01031,
+   "pred": 84.49818
+  },
+  {
+   "date": "2020-03-25",
+   "se_next": 81.69935,
+   "pred": 84.52579
+  },
+  {
+   "date": "2020-03-30",
+   "se_next": 82.08955,
+   "pred": 84.49507
+  }
+ ]
+}
+excluded_participant                  model  pooled_mae_all  pooled_mae_without  minus_baseline_all  minus_baseline_without  n_rows_all  n_rows_without
+                 p09               ensemble           2.205               2.137               0.034                   0.025        1414            1323
+                 p09           hgb_monotone           2.257               2.181               0.086                   0.070        1414            1323
+                 p09             last_night           2.844               2.771               0.673                   0.660        1414            1323
+                 p09          mixed_effects           2.510               2.433               0.339                   0.322        1414            1323
+                 p09 mixed_effects_anchored           2.181               2.123               0.011                   0.012        1414            1323
+                 p09                    mlp           2.230               2.159               0.059                   0.047        1414            1323
+                 p09      personal_baseline           2.171               2.111               0.000                   0.000        1414            1323
+                 p09          random_forest           2.193               2.130               0.023                   0.019        1414            1323
+                 p09                  ridge           2.192               2.130               0.021                   0.019        1414            1323
+=== exit code 0 at Sat Nov 28 12:44:32 IST 2026 ===
+
+=== figures started Sat Nov 28 12:44:33 IST 2026 ===
+wrote fig1_e6_pmdata_pooled_mae_diff.png / .pdf
+wrote fig1_legacy_per_participant.png / .pdf
+wrote fig2_best_vs_baseline_paired.png / .pdf
+wrote fig3_whatif_hgb_vs_monotone.png / .pdf
+wrote fig4_e10_power_curve.png / .pdf
+wrote fig5_e9_within_person_slopes.png / .pdf
+wrote fig6_e8_person_slopes.png / .pdf
+wrote fig7_e9_report_hours.png / .pdf
+wrote fig8_synthetic_est_vs_true_gain.png / .pdf
+=== exit code 0 at Sat Nov 28 12:44:38 IST 2026 ===
+=== ALL DONE Sat Nov 28 12:44:38 IST 2026 ===

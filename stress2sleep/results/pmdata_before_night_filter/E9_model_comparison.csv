@@ -1,0 +1,17 @@
+direction,model,mae_pooled,mae_participant_mean
+A: today's stress -> tonight's SE,population_mean,2.6741,2.8534
+A: today's stress -> tonight's SE,personal_baseline,2.1707,2.6968
+A: today's stress -> tonight's SE,ridge_controls_only,2.1814,2.626
+A: today's stress -> tonight's SE,ridge_controls_plus_predictor,2.1828,2.6294
+B: tonight's SE -> tomorrow's stress,population_mean,0.5134,0.5478
+B: tonight's SE -> tomorrow's stress,personal_baseline,0.5256,0.5229
+B: tonight's SE -> tomorrow's stress,ridge_controls_only,0.4838,0.4972
+B: tonight's SE -> tomorrow's stress,ridge_controls_plus_predictor,0.4823,0.4991
+A (sensitivity: stress reported before bedtime),population_mean,2.6826,2.8595
+A (sensitivity: stress reported before bedtime),personal_baseline,2.1736,2.7008
+A (sensitivity: stress reported before bedtime),ridge_controls_only,2.1858,2.6328
+A (sensitivity: stress reported before bedtime),ridge_controls_plus_predictor,2.1872,2.6359
+B (sensitivity: next-day report after waking),population_mean,0.5023,0.5493
+B (sensitivity: next-day report after waking),personal_baseline,0.5109,0.5269
+B (sensitivity: next-day report after waking),ridge_controls_only,0.4659,0.4941
+B (sensitivity: next-day report after waking),ridge_controls_plus_predictor,0.4644,0.4923

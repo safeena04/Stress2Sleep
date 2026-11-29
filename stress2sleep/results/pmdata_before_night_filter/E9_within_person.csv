@@ -1,0 +1,5 @@
+direction,beta,ci_lo,ci_hi,beta_std,n_rows,n_participants,boot_share_negative,boot_share_positive
+A: today's stress -> tonight's SE,-0.0975,-0.2577,0.0685,-0.0236,1390,15,0.887,0.113
+B: tonight's SE -> tomorrow's stress,-0.0158,-0.0287,-0.0017,-0.0638,1248,16,0.9865,0.0135
+A (sensitivity: stress reported before bedtime),-0.0884,-0.2526,0.0729,-0.0213,1382,15,0.861,0.139
+B (sensitivity: next-day report after waking),-0.0158,-0.0293,-0.0023,-0.0648,1196,16,0.9885,0.0115

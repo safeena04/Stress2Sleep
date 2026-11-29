@@ -1,0 +1,6 @@
+role,measure,key,expected,n,rho,p_one_sided_less,p_two_sided,ci_lo,ci_hi,n_boot_used,mdr_80pct_one_sided,mdr_80pct_two_sided,p_holm
+primary,Daily Stress Inventory score,dsi,negative,21,0.06246,0.60602,0.78796,-0.34894,0.45539,2000,0.55809,0.61721,
+secondary,STAI state anxiety,stai_state,negative,21,0.52796,0.99305,0.01389,0.0555,0.85435,2000,0.55809,0.61721,0.05557
+secondary,STAI trait anxiety,stai_trait,negative,20,0.03919,0.56514,0.86971,-0.46346,0.51447,2000,0.57202,0.63167,0.86971
+secondary,Before-sleep cortisol,cortisol,negative,20,0.29474,0.89643,0.20714,-0.21787,0.70454,2000,0.57202,0.63167,0.62141
+secondary,"Daytime HRV (median 5-min RMSSD, ms)",hrv,positive,21,0.20909,0.81849,0.36303,-0.33041,0.62662,2000,0.55809,0.61721,0.72605

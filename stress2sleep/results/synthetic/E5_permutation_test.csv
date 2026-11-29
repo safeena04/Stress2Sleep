@@ -1,0 +1,13 @@
+condition,model,seed,observed_gain,null_mean_gain,null_sd_gain,excess_gain,p_value,n_perm
+No effect (null),Ridge,42,-0.036,-0.0004,0.1012,-0.0356,0.6,19
+No effect (null),"Boosting, monotone",42,0.2983,0.3937,0.077,-0.0954,0.9,19
+No effect (null),Ridge,43,0.0867,-0.0288,0.0849,0.1155,0.1,19
+No effect (null),"Boosting, monotone",43,0.3304,0.3467,0.0653,-0.0163,0.6,19
+No effect (null),Ridge,44,0.0667,-0.0134,0.0994,0.08,0.3,19
+No effect (null),"Boosting, monotone",44,0.5341,0.4416,0.0851,0.0925,0.2,19
+Real effect,Ridge,42,1.6821,0.0188,0.1149,1.6634,0.05,19
+Real effect,"Boosting, monotone",42,1.6696,0.4577,0.0872,1.2118,0.05,19
+Real effect,Ridge,43,1.5904,0.0141,0.0649,1.5763,0.05,19
+Real effect,"Boosting, monotone",43,1.6999,0.4181,0.0821,1.2818,0.05,19
+Real effect,Ridge,44,1.7495,0.0074,0.1159,1.742,0.05,19
+Real effect,"Boosting, monotone",44,1.9864,0.5257,0.1159,1.4607,0.05,19

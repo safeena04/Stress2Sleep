@@ -1,0 +1,17 @@
+{
+  "label": "Pre-specified replication (rules in NEXT_STEPS.md, section 'E14 (approved)', written before any LifeSnaps model was run); associations, not causal effects",
+  "bound": 0.8,
+  "verdict": {
+    "supported": false,
+    "sentence": "H1 not supported: ridge with the previous day's tension share is not significantly better than the personal baseline (a tie; the simpler baseline is preferred)."
+  },
+  "dedupe": {
+    "extra_rows_dropped": 70,
+    "duplicated_keys": 70,
+    "keys_identical_in_all_columns": 69,
+    "keys_with_a_sema_answer": 0
+  },
+  "n_perm": 199,
+  "n_boot": 2000,
+  "runtime_sec": 83.2
+}

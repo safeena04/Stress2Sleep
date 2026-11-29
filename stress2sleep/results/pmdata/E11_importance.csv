@@ -1,0 +1,11 @@
+model,item,mae_increase_mean,mae_increase_sd,alignment
+ridge,fatigue,0.01421,0.00349,B
+ridge,mood,-0.00089,0.00184,B
+ridge,readiness,-0.00062,0.00053,B
+ridge,soreness,-0.00237,0.00122,B
+ridge,stress,0.00677,0.00284,B
+random_forest,fatigue,0.01413,0.00571,B
+random_forest,mood,-0.00201,0.00248,B
+random_forest,readiness,-0.00587,0.0029,B
+random_forest,soreness,0.00364,0.00261,B
+random_forest,stress,0.00441,0.00408,B

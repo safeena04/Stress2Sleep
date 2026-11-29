@@ -1,0 +1,11 @@
+participant_id,model,model_label,stress_level,pred_se_mean,pred_se_q10,pred_se_q90,n_days
+p06,hgb,"Boosting, unconstrained",1.0,87.9573,86.2712,89.3581,143
+p06,hgb,"Boosting, unconstrained",2.0,88.5646,86.432,90.1583,143
+p06,hgb,"Boosting, unconstrained",3.0,88.8028,87.4349,90.0083,143
+p06,hgb,"Boosting, unconstrained",4.0,89.0882,87.8146,90.0349,143
+p06,hgb,"Boosting, unconstrained",5.0,88.971,87.9305,90.1734,143
+p06,hgb_monotone,"Boosting, monotone",1.0,89.674,87.9436,90.8193,143
+p06,hgb_monotone,"Boosting, monotone",2.0,89.4664,87.9436,90.6356,143
+p06,hgb_monotone,"Boosting, monotone",3.0,88.9185,87.3965,89.991,143
+p06,hgb_monotone,"Boosting, monotone",4.0,88.7191,87.2935,89.7887,143
+p06,hgb_monotone,"Boosting, monotone",5.0,88.3546,87.0949,89.229,143

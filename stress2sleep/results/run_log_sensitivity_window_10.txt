@@ -1,0 +1,13 @@
+window 18:00-10:00: 16 participants, 1469 labelled nights
+  E5 PMData seed=0 Ridge: obs=0.076 null=0.025 p=0.450
+  E5 PMData seed=0 Boosting, monotone: obs=0.492 null=0.542 p=0.600
+  E6 [pmdata] seed=0 personal_baseline  MAE=2.159 R2=0.264 cov90=0.899 1s
+  E6 [pmdata] seed=0 last_night         MAE=2.828 R2=-0.248 cov90=0.899 1s
+  E6 [pmdata] seed=0 ridge              MAE=2.178 R2=0.257 cov90=0.900 2s
+  E6 [pmdata] seed=0 mixed_effects      MAE=2.468 R2=0.059 cov90=0.906 34s
+  E6 [pmdata] seed=0 mixed_effects_anchored MAE=2.172 R2=0.253 cov90=0.897 34s
+  E6 [pmdata] seed=0 random_forest      MAE=2.178 R2=0.261 cov90=0.900 109s
+  E6 [pmdata] seed=0 hgb_monotone       MAE=2.266 R2=0.205 cov90=0.900 70s
+  E6 [pmdata] seed=0 mlp                MAE=2.206 R2=0.246 cov90=0.901 17s
+  E6 [pmdata] seed=0 ensemble           MAE=2.173 R2=0.265 cov90=0.900 261s
+done C:\Users\rkred\Downloads\stress2sleep\stress2sleep\results\pmdata_sensitivity_window_10

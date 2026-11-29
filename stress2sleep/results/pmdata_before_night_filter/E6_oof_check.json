@@ -1,0 +1,69 @@
+{
+  "models": {
+    "personal_baseline": {
+      "pooled_mae_rerun": 2.1706617011221767,
+      "pooled_mae_saved": 2.1707,
+      "abs_diff_pooled": 3.829887782336172e-05,
+      "max_abs_diff_per_participant": 4.5723325025504025e-05,
+      "reproduced": true
+    },
+    "last_night": {
+      "pooled_mae_rerun": 2.8442374557993384,
+      "pooled_mae_saved": 2.8442,
+      "abs_diff_pooled": 3.745579933855936e-05,
+      "max_abs_diff_per_participant": 4.894824987555779e-05,
+      "reproduced": true
+    },
+    "ridge": {
+      "pooled_mae_rerun": 2.1919211869281505,
+      "pooled_mae_saved": 2.1919,
+      "abs_diff_pooled": 2.1186928150562778e-05,
+      "max_abs_diff_per_participant": 4.970189872088859e-05,
+      "reproduced": true
+    },
+    "mixed_effects": {
+      "pooled_mae_rerun": 2.748066288315242,
+      "pooled_mae_saved": 2.7481,
+      "abs_diff_pooled": 3.371168475796438e-05,
+      "max_abs_diff_per_participant": 4.543853437199985e-05,
+      "reproduced": true
+    },
+    "mixed_effects_anchored": {
+      "pooled_mae_rerun": 2.179764233588951,
+      "pooled_mae_saved": 2.1798,
+      "abs_diff_pooled": 3.576641104929834e-05,
+      "max_abs_diff_per_participant": 4.927221258355097e-05,
+      "reproduced": true
+    },
+    "random_forest": {
+      "pooled_mae_rerun": 2.188096058883321,
+      "pooled_mae_saved": 2.1881,
+      "abs_diff_pooled": 3.9411166787850505e-06,
+      "max_abs_diff_per_participant": 4.5945331381691545e-05,
+      "reproduced": true
+    },
+    "hgb_monotone": {
+      "pooled_mae_rerun": 2.2681116180958742,
+      "pooled_mae_saved": 2.2681,
+      "abs_diff_pooled": 1.1618095874244005e-05,
+      "max_abs_diff_per_participant": 4.3334314063336876e-05,
+      "reproduced": true
+    },
+    "mlp": {
+      "pooled_mae_rerun": 2.1959976018646374,
+      "pooled_mae_saved": 2.196,
+      "abs_diff_pooled": 2.3981353627355873e-06,
+      "max_abs_diff_per_participant": 4.95029685563253e-05,
+      "reproduced": true
+    },
+    "ensemble": {
+      "pooled_mae_rerun": 2.192778311566595,
+      "pooled_mae_saved": 2.1928,
+      "abs_diff_pooled": 2.168843340522031e-05,
+      "max_abs_diff_per_participant": 4.62198706383532e-05,
+      "reproduced": true
+    }
+  },
+  "all_reproduced": true,
+  "tolerance": 5.5e-05
+}

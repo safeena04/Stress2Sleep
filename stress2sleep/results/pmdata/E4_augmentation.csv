@@ -1,0 +1,9 @@
+variant,model,mae_mean,mae_std,r2_mean,r2_std,effect_abs_error_mean,effect_abs_error_std,est_gain_minus1_mean,est_gain_minus1_std,true_gain_minus1_mean,true_gain_minus1_std
+Real only,Ridge,2.1919,,0.261,,,,-0.0174,,,
+Real only,"Boosting, monotone",2.257,,0.2137,,,,0.4348,,,
+Real + synthetic (1:1),Ridge,2.1911,,0.2641,,,,-0.0392,,,
+Real + synthetic (1:1),"Boosting, monotone",2.2181,,0.2375,,,,0.4283,,,
+Real + synthetic (1:3),Ridge,2.1944,,0.2619,,,,-0.0019,,,
+Real + synthetic (1:3),"Boosting, monotone",2.2613,,0.2014,,,,0.4345,,,
+"Synthetic only, 3x (TSTR)",Ridge,2.2046,,0.2565,,,,-0.1599,,,
+"Synthetic only, 3x (TSTR)","Boosting, monotone",2.314,,0.1712,,,,0.4952,,,

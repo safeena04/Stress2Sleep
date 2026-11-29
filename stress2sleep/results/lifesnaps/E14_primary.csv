@@ -1,0 +1,3 @@
+label,n_participants,n_nights,pooled_mae_model,pooled_mae_baseline,mean_participant_mae_model,mean_participant_mae_baseline,mae_diff_model_minus_baseline,ci_lo,ci_hi,wilcoxon_p,model
+ridge,31,1447,2.25224,2.23473,2.23332,2.21773,0.01559,-0.00175,0.03557,0.26389,ridge
+random_forest,31,1447,2.26776,2.23473,2.24695,2.21773,0.02922,0.00121,0.06166,0.16942,random_forest

@@ -1,0 +1,4 @@
+model,est_gain_minus1_mean,est_gain_minus1_std,true_gain_minus1_mean,true_gain_minus1_std,stress_block_mae_increase_mean,stress_block_mae_increase_std,baseline_block_mae_increase_mean,baseline_block_mae_increase_std
+Ridge,0.0391,0.0658,0.0,0.0,0.0012,0.0107,1.3333,1.2358
+"Boosting, unconstrained",-0.0521,0.1218,0.0,0.0,-0.0308,0.0227,1.2047,1.2356
+"Boosting, monotone",0.3876,0.1279,0.0,0.0,0.0088,0.0314,1.1262,1.0952

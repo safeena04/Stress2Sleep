@@ -1,0 +1,5 @@
+{
+  "label": "POST-HOC robustness check (not pre-specified)",
+  "n_boot": 500,
+  "seed": 20240601
+}

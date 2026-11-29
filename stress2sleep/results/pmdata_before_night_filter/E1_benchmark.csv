@@ -1,0 +1,10 @@
+model,mae_mean,mae_std,rmse_mean,rmse_std,r2_mean,r2_std,auroc_poor_mean,auroc_poor_std,coverage90_mean,coverage90_std,interval_width_mean,interval_width_std,monotonicity_violation_rate_mean,monotonicity_violation_rate_std,est_gain_minus1_mean,est_gain_minus1_std,true_gain_minus1_mean,true_gain_minus1_std,effect_abs_error_mean,effect_abs_error_std
+Population mean,2.6741,,3.4217,,-0.0526,,,,0.8968,,10.9812,,0.0,,0.0,,,,,
+Personal baseline (past nights),2.1707,,2.8742,,0.2573,,0.7751,,0.8988,,9.0,,0.0,,0.0,,,,,
+Last night's SE,2.8442,,3.7355,,-0.2546,,0.7153,,0.9002,,12.0287,,0.0,,0.0,,,,,
+"Ridge, stress + baseline",2.1919,,2.8859,,0.2512,,0.7684,,0.9009,,9.184,,0.4589,,0.0766,,,,,
+"Boosting, unconstrained",2.3185,,3.0401,,0.169,,0.7215,,0.9029,,9.8123,,0.9885,,-0.1857,,,,,
+"Boosting, monotone, stress only",2.7494,,3.5341,,-0.123,,0.3658,,0.8914,,11.3618,,0.0,,0.5707,,,,,
+"Boosting, monotone, absolute target",2.2635,,2.9703,,0.2068,,0.7427,,0.9084,,9.735,,0.0,,0.5381,,,,,
+"Boosting, monotone (main)",2.2681,,2.9665,,0.2088,,0.7418,,0.907,,9.6565,,0.0,,0.4967,,,,,
+"Boosting, monotone, full context",2.3237,,3.0127,,0.184,,0.7346,,0.9077,,9.8755,,0.0,,0.3908,,,,,

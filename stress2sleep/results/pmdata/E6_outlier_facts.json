@@ -1,0 +1,128 @@
+{
+  "participant": "p12",
+  "wellness_reports": 83,
+  "sleep_logs_total": 8,
+  "daily_rows": 83,
+  "nights_with_se_next": 1,
+  "labelled_nights": 1,
+  "labelled_se": [
+    89.0
+  ],
+  "labelled_dates": [
+    "2020-02-14"
+  ],
+  "other_participants_labelled_nights_min_median_max": [
+    29,
+    95,
+    143
+  ],
+  "sleep_logs": [
+    {
+      "date_of_sleep": "2019-11-07",
+      "start": "2019-11-07 14:08:00",
+      "end": "2019-11-07T15:21:00.000",
+      "time_in_bed_min": 73,
+      "minutes_asleep": 70,
+      "type": "classic",
+      "se": 95.9,
+      "start_hour": 14
+    },
+    {
+      "date_of_sleep": "2019-11-11",
+      "start": "2019-11-11 16:22:30",
+      "end": "2019-11-11T20:05:30.000",
+      "time_in_bed_min": 223,
+      "minutes_asleep": 223,
+      "type": "classic",
+      "se": 100.0,
+      "start_hour": 16
+    },
+    {
+      "date_of_sleep": "2019-11-14",
+      "start": "2019-11-14 15:02:00",
+      "end": "2019-11-14T18:03:00.000",
+      "time_in_bed_min": 181,
+      "minutes_asleep": 178,
+      "type": "classic",
+      "se": 98.3,
+      "start_hour": 15
+    },
+    {
+      "date_of_sleep": "2019-11-15",
+      "start": "2019-11-15 17:22:00",
+      "end": "2019-11-15T23:15:30.000",
+      "time_in_bed_min": 353,
+      "minutes_asleep": 348,
+      "type": "classic",
+      "se": 98.6,
+      "start_hour": 17
+    },
+    {
+      "date_of_sleep": "2019-11-24",
+      "start": "2019-11-24 13:35:00",
+      "end": "2019-11-24T20:10:30.000",
+      "time_in_bed_min": 395,
+      "minutes_asleep": 390,
+      "type": "classic",
+      "se": 98.7,
+      "start_hour": 13
+    },
+    {
+      "date_of_sleep": "2020-01-15",
+      "start": "2020-01-15 21:17:30",
+      "end": "2020-01-15T22:27:30.000",
+      "time_in_bed_min": 70,
+      "minutes_asleep": 68,
+      "type": "classic",
+      "se": 97.1,
+      "start_hour": 21
+    },
+    {
+      "date_of_sleep": "2020-02-15",
+      "start": "2020-02-14 21:42:30",
+      "end": "2020-02-15T07:44:00.000",
+      "time_in_bed_min": 601,
+      "minutes_asleep": 535,
+      "type": "stages",
+      "se": 89.0,
+      "start_hour": 21
+    },
+    {
+      "date_of_sleep": "2020-02-23",
+      "start": "2020-02-23 14:56:30",
+      "end": "2020-02-23T17:02:00.000",
+      "time_in_bed_min": 125,
+      "minutes_asleep": 112,
+      "type": "classic",
+      "se": 89.6,
+      "start_hour": 14
+    }
+  ],
+  "logs_starting_between_08_and_18": 6,
+  "logs_overnight": 2,
+  "all_participants_nights": {
+    "p01": 137,
+    "p02": 94,
+    "p03": 42,
+    "p04": 132,
+    "p05": 107,
+    "p06": 143,
+    "p07": 127,
+    "p08": 95,
+    "p09": 91,
+    "p10": 82,
+    "p11": 106,
+    "p12": 1,
+    "p13": 34,
+    "p14": 102,
+    "p15": 92,
+    "p16": 29
+  },
+  "personal_baseline_predictions": [
+    {
+      "date": "2020-02-14",
+      "se_next": 89.0183,
+      "pred": 87.38417
+    }
+  ]
+}

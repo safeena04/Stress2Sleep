@@ -1,0 +1,3 @@
+condition,model,seed,observed_gain,null_mean_gain,null_sd_gain,excess_gain,p_value,n_perm
+PMData,Ridge,0,0.0766,0.0022,0.1206,0.0745,0.3,19
+PMData,"Boosting, monotone",0,0.4967,0.5313,0.168,-0.0346,0.75,19

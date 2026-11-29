@@ -1,0 +1,5 @@
+dataset,model,W,chi2,df,p_value,n_folds,n_features
+PMData,random_forest,0.750744,84.083333,7,0.0,16,8
+PMData,ridge,0.574033,64.291667,7,0.0,16,8
+LifeSnaps,random_forest,0.873465,81.232258,3,0.0,31,4
+LifeSnaps,ridge,0.554631,51.580645,3,0.0,31,4

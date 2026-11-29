@@ -1,0 +1,116 @@
+{
+  "source": "synthetic",
+  "data": {
+    "participants": 16,
+    "days": 1986,
+    "labelled_nights": 1986,
+    "se_mean": 88.96,
+    "se_sd": 4.94,
+    "stress_mean": 2.94,
+    "poor_se_rate": 0.176
+  },
+  "augment_ratio": 0.0,
+  "participant_held_out": {
+    "n": 1986,
+    "mae": 2.8141,
+    "rmse": 3.7942,
+    "r2": 0.4109,
+    "spearman": 0.6571,
+    "poor_rate": 0.1762,
+    "auroc_poor": 0.8392,
+    "bal_acc_poor": 0.6871,
+    "coverage90": 0.8912,
+    "interval_width": 11.7611,
+    "fold_r2_mean": 0.0768,
+    "n_folds": 10,
+    "monotonicity_violation_rate": 0.0,
+    "est_gain_minus1": 1.7386,
+    "true_gain_minus1": 1.5733,
+    "effect_abs_error": 0.1653,
+    "effect_row_corr": 0.3033
+  },
+  "baselines_participant_held_out": {
+    "personal_baseline": {
+      "n": 1986,
+      "mae": 2.9621,
+      "rmse": 3.9892,
+      "r2": 0.3488,
+      "spearman": 0.6074,
+      "poor_rate": 0.1762,
+      "auroc_poor": 0.787,
+      "bal_acc_poor": 0.6003,
+      "coverage90": 0.8948,
+      "interval_width": 12.3958,
+      "fold_r2_mean": -0.0177,
+      "n_folds": 10,
+      "monotonicity_violation_rate": 0.0,
+      "est_gain_minus1": 0.0,
+      "true_gain_minus1": 1.5733,
+      "effect_abs_error": 1.5733
+    },
+    "last_night": {
+      "n": 1986,
+      "mae": 3.3723,
+      "rmse": 4.5791,
+      "r2": 0.142,
+      "spearman": 0.5872,
+      "poor_rate": 0.1762,
+      "auroc_poor": 0.7908,
+      "bal_acc_poor": 0.6636,
+      "coverage90": 0.8983,
+      "interval_width": 14.0229,
+      "fold_r2_mean": -0.3235,
+      "n_folds": 10,
+      "monotonicity_violation_rate": 0.0,
+      "est_gain_minus1": 0.0,
+      "true_gain_minus1": 1.5733,
+      "effect_abs_error": 1.5733
+    }
+  },
+  "temporal_split": {
+    "n": 589,
+    "mae": 2.7593,
+    "rmse": 3.7774,
+    "r2": 0.42,
+    "spearman": 0.6897,
+    "poor_rate": 0.1732,
+    "auroc_poor": 0.8399,
+    "bal_acc_poor": 0.663,
+    "coverage90": 0.9015,
+    "interval_width": 11.9101,
+    "monotonicity_violation_rate": 0.0
+  },
+  "model": {
+    "kind": "hgb_monotone",
+    "feature_set": "stress_baseline",
+    "anchor_baseline": true,
+    "features": [
+      "stress",
+      "stress_roll3",
+      "stress_delta",
+      "stress_dev",
+      "stress_z",
+      "stress_streak",
+      "stress_lag1",
+      "se_baseline"
+    ],
+    "train_mean_se": 88.956,
+    "conformal_q90": 6.003,
+    "n_calibration_residuals": 1986
+  },
+  "importance_in_sample": {
+    "today_stress_features": {
+      "mae_increase": 0.7436,
+      "sd": 0.0365
+    },
+    "yesterday_stress": {
+      "mae_increase": 0.0931,
+      "sd": 0.0096
+    },
+    "personal_se_baseline": {
+      "mae_increase": 1.7479,
+      "sd": 0.042
+    }
+  },
+  "saved_at": "2026-11-27T17:54:25+00:00"
+}

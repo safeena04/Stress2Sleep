@@ -1,0 +1,40 @@
+calibrated effect_scale per target gain: {0.0: 0.0, 0.25: 0.135, 0.5: 0.272, 1.0: 0.553, 1.5: 0.842}
+# E10: calibrated power analysis (pmdata)
+
+**Exploratory follow-up (not part of the pre-specified analysis plan).**
+
+## Question
+
+If stress really changed next-night sleep efficiency by a given amount in a study like PMData (same number of people, days, stress and SE variability), how often would the project's pipeline - ridge, leave-one-participant-out, within-person stress permutation test - report an effect that beats the permutation null? Power = share of simulated studies with permutation p <= 0.05.
+
+## Setup
+
+- Synthetic structural model calibrated to **all** PMData participants (`calibrate_from_real`). This is a study-design calculation, not a held-out evaluation, so using all of PMData for calibration is intended. Calibrated values: 16 participants x 102 days, mean stress 3.09 (within-person SD 0.66, AR 0.24), mean SE 87.7 (between-person SD 2.43), night-noise SD 0.22.
+- The stress effect is set separately for each effect size so that the model's own true gain (SE points gained if today's stress were one level lower, averaged over days with stress >= 2) equals the target. The 'realised true gain' column is the average actually obtained in the simulated studies.
+- 20 simulated studies per effect size, ridge only, 19 within-person permutations, leave-one-participant-out. The same 20 data seeds are used for every effect size, so differences between rows are not simulation noise.
+
+## Result
+
+| target gain (SE pts per level) | effect_scale | realised true gain | sims | detected | power | CI lo | CI hi | mean est. gain (ridge) | mean null gain |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.000 | 0.000 | 0.000 | 20.000 | 2.000 | 0.10 | 0.03 | 0.30 | 0.014 | -0.002 |
+| 0.250 | 0.135 | 0.260 | 20.000 | 15.000 | 0.75 | 0.53 | 0.89 | 0.273 | -0.000 |
+| 0.500 | 0.272 | 0.520 | 20.000 | 20.000 | 1.00 | 0.84 | 1.00 | 0.537 | 0.001 |
+| 1.000 | 0.553 | 1.038 | 20.000 | 20.000 | 1.00 | 0.84 | 1.00 | 1.078 | 0.003 |
+| 1.500 | 0.842 | 1.557 | 20.000 | 20.000 | 1.00 | 0.84 | 1.00 | 1.639 | 0.006 |
+
+CI = 95% Wilson interval for the power. With 20 simulations these intervals are wide (roughly +/- 0.2 around 50%), so read the table as a rough dose-response, not as exact power values.
+
+**Smallest effect detected in at least 80% of simulated studies: 0.50 SE points per stress level** (first grid value with power >= 0.80); linear interpolation between grid values puts the 80% point near 0.30.
+
+False-positive rate at effect 0: 2 of 20 simulated studies (0.10; a valid test is expected near or below 0.05, and with only 20 simulations this is a rough check). With 19 permutations the smallest possible p-value is 0.05, so 'detected' means the observed gain exceeded all 19 permuted gains.
+
+For context: on the real PMData the ridge model's estimated gain was 0.077 SE points per level (permutation p = 0.30). Compare with the 'mean est. gain' column, which is what the ridge model reports in these simulations (typically below the true gain because of shrinkage).
+
+## How to read this
+
+- A non-significant PMData result is only informative about effects the design could have detected. Effects smaller than the 80%-power point above cannot be ruled out by the PMData null result.
+- Power depends on the model's assumptions (linear effect, the same effect for everyone, the calibrated stress and SE variability). A person-specific or non-linear effect would change it.
+- The calibration uses PMData's marginal distributions only; the real within-person stress -> SE slope in PMData was close to zero, which is why the effect size is set by hand on a grid.
+- Exploratory follow-up: the effect-size grid was fixed in NEXT_STEPS before results existed, but this analysis itself was not part of the pre-specified plan.
+

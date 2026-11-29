@@ -1,0 +1,32 @@
+{
+  "label": "Sensitivity analysis (not the primary rule)",
+  "night_window": "18:00-10:00",
+  "primary_window": "18:00-06:00",
+  "labelled_nights": 1469,
+  "info": {
+    "best_mae_model": "personal_baseline",
+    "verdict": "No model is significantly better than personal_baseline; the simplest of the tied models is personal_baseline.",
+    "friedman_p": 3.8214810365425704e-08,
+    "n_participants": 16,
+    "models": [
+      "personal_baseline",
+      "last_night",
+      "ridge",
+      "mixed_effects",
+      "mixed_effects_anchored",
+      "random_forest",
+      "hgb_monotone",
+      "mlp",
+      "ensemble"
+    ],
+    "post_hoc_models": [
+      "mixed_effects_anchored"
+    ],
+    "bootstrap_seed": 20240601,
+    "n_bootstrap": 2000,
+    "ensemble_coverage90": [
+      0.899931926480599
+    ]
+  },
+  "runtime_sec": 847.6
+}
